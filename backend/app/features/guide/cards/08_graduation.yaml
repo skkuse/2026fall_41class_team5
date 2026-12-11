@@ -1,0 +1,13 @@
+cardId: 8
+category: 학사
+title: 졸업요건 확인
+status: ok
+updatedDaysAgo: 1
+changeSummary: 영어 졸업요건 안내가 수정됐어요.
+body: |
+  전공·교양 이수학점과 졸업 인증 요건은 학과 안내에서 확인해요 [1].
+  이 카드는 참고용이며 최종 판정은 학사 시스템 기준이에요.
+sourceUrls:
+  - https://demo.skku.edu/notice/5530
+checklist:
+  - {itemId: 8, title: 졸업요건 점검, dueInDays: 30}

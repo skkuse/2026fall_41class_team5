@@ -1,0 +1,68 @@
+{
+ "_note": "합성 이수 내역 (시연용, 실제 학생 아님): 소프트웨어학과 2025 입학, 2026-2학기 기준 2학년",
+ "courses": [
+  {
+   "courseCode": "DASF004",
+   "courseName": "프로그래밍기초와실습",
+   "credits": 3,
+   "category": "DS기반",
+   "semester": "2025-1",
+   "source": "text",
+   "area": "DS"
+  },
+  {
+   "courseCode": "DASF008",
+   "courseName": "데이터분석과AI기초",
+   "credits": 3,
+   "category": "DS기반",
+   "semester": "2025-1",
+   "source": "text",
+   "area": "DS"
+  },
+  {
+   "courseCode": "GEDG001",
+   "courseName": "영어쓰기",
+   "credits": 2,
+   "category": "소통과사고",
+   "semester": "2025-1",
+   "source": "text",
+   "area": "교양"
+  },
+  {
+   "courseCode": "DASF003",
+   "courseName": "공학컴퓨터프로그래밍",
+   "credits": 3,
+   "category": "DS기반",
+   "semester": "2025-2",
+   "source": "text",
+   "area": "DS"
+  },
+  {
+   "courseCode": "SWE2015",
+   "courseName": "자료구조개론",
+   "credits": 3,
+   "category": "전공코어",
+   "semester": "2025-2",
+   "source": "text",
+   "area": "전공"
+  },
+  {
+   "courseCode": "SWE2001",
+   "courseName": "시스템프로그램",
+   "credits": 3,
+   "category": "전공코어",
+   "semester": "2026-1",
+   "source": "text",
+   "area": "전공"
+  },
+  {
+   "courseCode": "SWE2026",
+   "courseName": "문제해결",
+   "credits": 3,
+   "category": "전공",
+   "semester": "2026-1",
+   "source": "text",
+   "area": "전공"
+  }
+ ]
+}

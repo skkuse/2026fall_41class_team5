@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/v1/push/subscriptions",
+    "body": {
+      "endpoint": "https://push.example.test/abc",
+      "keys": {
+        "p256dh": "MOCK-p256dh",
+        "auth": "MOCK-auth"
+      }
+    }
+  },
+  "status": 201,
+  "response": {
+    "subscriptionId": 1
+  }
+}

@@ -1,0 +1,486 @@
+# Graduation rules per department and admission year (SDD GraduationRule; evaluated by code, CON-005).
+# A completed course counts toward a key when its GLS 이수구분 (category) or 영역 (area) equals the key or
+# is listed under the key in `groups` (GLS spells some areas differently across years).
+#
+# Sources (all public, collected 2026-12-06; page numbers are the printed ones):
+#   Y26  2026 대학요람 https://www.skku.edu/_res/skku/etc/대학요람2026-ebook용.pdf
+#        p.233 학과별 전공학점 이수기준표(단일전공/복수전공), p.244 성균교양, p.251 DS교육과정
+#   C25  2025학년도 학위과정별 학점이수표 https://ibook.skku.edu/Viewer/9Z7PQRUQAWJY (p.229-230)
+#   H06  2026 학사제도 안내 · 학사과정 교육과정 이수 https://ibook.skku.edu/Viewer/2026skku06
+#        p.17 국제어수업 의무학점(2024학번부터), p.20 2025~2026학번 / p.21 2024학번 / p.22 2021~2023학번
+#        성균교양(중점·균형) 이수표, p.35 DS교육과정, p.38 2024~2026학번 / p.40 2021~2023학번 학과별 전공학점 이수기준표
+#   H15  2026 학사제도 안내 · 졸업요건 https://ibook.skku.edu/Viewer/2026skku15 (평점·3품·졸업평가)
+#   R22..R26  학과별 교육과정 로드맵 (전공코어 기초필수, 공학인증 필수, 학년별 권장과목)
+#        R26 https://ibook.skku.edu/Viewer/VRLS22C2SSJJ  R25 https://ibook.skku.edu/Viewer/VHU69TATZAAX
+#        R24 https://ibook.skku.edu/Viewer/CCEJ0QCJQ16R  R23 https://ibook.skku.edu/Viewer/I1JEQ38V7IU6
+#        R22 https://ibook.skku.edu/Viewer/ZFY6DOLKN45U
+#   Department sites
+#   SWG  소프트웨어학과 졸업요건 https://cse.skku.edu/cse/dept_require.do (학번별 졸업평가 항목) and
+#        「소프트웨어학과 및 컴퓨터공학과 학사과정 졸업평가 지침」(25.06.01) linked there: 제3조, 제6~9절
+#   SWR  소프트웨어학과 로드맵 https://cse.skku.edu/cse/dept_roadmap.do (21~23학번, 24~25학번, 2026)
+#   EER  전자전기공학부 졸업요건 https://eee.skku.edu/eee/dept_requirements.do (졸업요건·전공 이수표·DS·졸업평가)
+#   EEM  전자전기공학부 2021학년도 로드맵 (EER 교육과정 첨부, skku.edu download masterId=3173)
+#   BZC  경영학과 공지 「전공 최소 이수학점 및 전공핵심(전공코어) 교과목 안내」
+#        https://biz.skku.edu/bizskk/notice.do?mode=view&articleNo=200616
+#   BZE  경영학과 공지 「졸업평가 제출 안내 (2026학년도 2학기)」
+#        https://biz.skku.edu/bizskk/notice.do?mode=view&articleNo=224316
+# Course codes come from the course lists in Y26 and the department sites. Values we could not find for a
+# year are listed under `unverified` and shown to the student; nothing is guessed silently.
+#
+# Keys used below
+#   requiredCourses   every code must be completed           [{code, name}] (nested lists are flattened)
+#   requiredChoices   at least `min` (default 1) codes of each group   [{label, anyOf: [codes], min}]
+#   areaSpread        credits under `key` must come from at least `minAreas` of `areas`
+#   doubleMajor       major minimums when the student takes a 복수전공 (shown as a note; no profile field)
+#   checks            requirements a transcript cannot prove (GPA, 3품 ...) -> "직접 확인" note (lists flattened)
+
+_common:
+  checks_base: &checks_base   # H15, EER 1.: 2020학번 이후 공통
+    - 졸업 평점평균 2.50 이상
+    - 8학기 이상 등록
+    - "3품 인증: 인성(필수) + 글로벌·창의·AI·인턴십 중 2개 분야"
+  intl18: &intl18   # H06 p.17, EER 1.: 2024학번부터 (외국인 학생 제외)
+    - 국제어수업 18학점 이상, 그중 전공 12학점 이상 (2024학번부터, 외국인 학생 제외)
+  groups: &groups
+    전공: [전공코어, 전공심화, 실험실습]
+    성균인성·리더십: [성균인성.리더십]
+    고전·명저: [고전.명저]
+    소통과사고: [의사소통]
+    글로벌: [글로벌(필수)]
+    균형교양: [인간/문화, 사회/역사, 자연/과학/기술]
+    자연과학기반: [인문사회과학/자연과학기반]
+    기반교양: [인문사회과학기반, 자연과학기반, 인문사회과학/자연과학기반]
+    DS기반: [DS기반(공통), DS기반(계열1), DS기반(계열2), DS기반(계열3)]
+  english: &english {code: GEDG001, name: 영어쓰기}
+  writing: &writing
+    label: 소통과사고 글쓰기 1과목 (창의적·학술적·과학기술글쓰기 중)
+    anyOf: [GEDW001, GEDW002, GEDW004]
+  balanced2: &balanced2
+    key: 균형교양
+    minAreas: 2
+    areas: [인간/문화, 사회/역사, 자연/과학/기술]
+
+  # ---- 소프트웨어학과
+  sw_core_basic: &sw_core_basic   # SWG 제9절 전공코어 기초필수 (2024학번부터, 원전공·복수전공 모두), R25/R26
+    - {code: SWE2015, name: 자료구조개론}
+    - {code: SWE2001, name: 시스템프로그램}
+    - {code: SWE2016, name: 알고리즘개론}
+    - {code: SWE3005, name: 컴퓨터구조개론}
+  sw_industry: &sw_industry   # SWG 제3조 3호·제7절: 2022학번부터 (순수 외국인 학생은 면제)
+    label: 산학협력프로젝트 1과목 (산학협력프로젝트·산학협력프로젝트1~3 중, 순수 외국인 학생은 면제)
+    anyOf: [SWE2028, SWE2017, SWE2018, SWE2025]   # SWE2025 산학협력프로젝트3: 학과 학번별 졸업평가 안내(24.04.09)
+  sw_10k: &sw_10k   # SWG 제8절 1만라인프로젝트 지정과목: 2022학번부터, 2과목 이상
+    label: 1만라인프로젝트 지정과목(데이터베이스개론·운영체제·컴퓨터구조개론·컴퓨터네트웍개론·프로그래밍언어) 중 2과목 이상
+    anyOf: [SWE3003, SWE3004, SWE3005, SWE3022, SWE3006]
+    min: 2
+  sw_intern: &sw_intern   # SWG 제6절
+    - "학과 졸업평가 인턴십: 기업·연구소·공공기관 4주(파트타임 160시간) 이상 또는 소프트웨어융합대학 연구실 6개월 이상"
+  sw_dm_capstone: &sw_dm_capstone   # SWG 제3조 5호
+    - 복수전공생(2019년 2학기 이후 진입)은 학과 졸업평가 대신 캡스톤설계프로젝트(SWE3028) 이수
+  sw_recommended: &sw_recommended   # SWR 21~23학번·24~25학번 로드맵과 R26의 1~2학년 배치가 같아요
+    1-1: [DASF004, SWE2020]
+    1-2: [DASF003, SWE2015, SWE2019]
+    2-1: [SWE2001, SWE2026, SWE2021, SWE2023]
+    2-2: [SWE2016, SWE3005, SWE2003, SWE2024]
+
+  # ---- 전자전기공학부
+  ee_abeek: &ee_abeek   # EEM, R22~R26 '◎공학인증필수'
+    - {code: EEE2009, name: 전기자기학1}
+    - {code: EEE2010, name: 전기자기학2}
+    - {code: EEE2006, name: 물리전자}
+    - {code: EEE2011, name: 회로이론1}
+    - {code: EEE2012, name: 회로이론2}
+    - {code: EEE2013, name: 전자회로1}
+    - {code: EEE2008, name: 신호및시스템}
+    - {code: EEE3056, name: 전자전기기술사업화세미나}
+    - {code: ICE3037, name: 종합설계프로젝트}
+    - {code: GEDT017, name: 창의적융합디자인}
+  ee_logic: &ee_logic {label: 논리회로, anyOf: [ICE2001, COM2006]}
+  ee_lab: &ee_lab
+    label: 일반물리학실험1·2, 일반화학실험1·2 중 1과목
+    anyOf: [GEDB009, GEDB011, GEDB013, GEDB015]
+  ee_recommended: &ee_recommended   # EEM(2021)·R26 2학년 ◎ 과목 (배치 같음)
+    2-1: [EEE2009, EEE2011, ICE2001, ICE2016]
+    2-2: [EEE2010, EEE2006, EEE2012, ICE2017]
+  ee_eval: &ee_eval   # EER 5. 졸업평가
+    - 학과 졸업평가 종합설계프로젝트(ICE3037)는 7학기(졸업 직전 학기)에 수강해야 인정돼요 (교환학생·복수전공·조기졸업 등은 마지막 학기도 가능)
+  ee_old_ds: &ee_old_ds   # EER 3. DS 교육과정 이수표 (2021학번부터)
+    - "DS기반(필수, 2021학번부터): 공학컴퓨터프로그래밍·프로그래밍기초와실습·AI기초와활용(DASF005)·데이터분석기초(DASF006)"
+
+  # ---- 경영학과
+  biz_core: &biz_core   # BZC: 21학번 이후 전공코어 11과목 모두 이수 (33학점)
+    - {code: BIZ2021, name: 관리회계}
+    - {code: BIZ2022, name: 회계원리}
+    - {code: BUS2003, name: 마케팅관리}
+    - {code: BUS2005, name: 소비자행동}
+    - {code: BUS2006, name: 재무관리}
+    - {code: BUS2007, name: 투자론}
+    - {code: BUS2013, name: 경영통계}
+    - {code: BUS2015, name: 경영정보시스템}
+    - {code: BUS2028, name: 조직행동}
+    - {code: BUS3008, name: 경영전략}
+    - {code: BUS3045, name: 비즈니스애널리틱스}
+  biz_eval: &biz_eval   # BZE (복수전공생도 동일)
+    - "학과 졸업평가(복수전공생도 제출): 공인영어(TOEIC 820·TOEIC Speaking 140·TOEFL iBT 83·NEW TEPS 381·OPIc IM·IELTS 6.5·G-TELP Level2 73 중 1개, 2년 이내 국내 정기시험), 국가고시·공인자격시험 1차 합격, 재학 중 2년 이상 재직 중 1개"
+
+  # ---- 성균교양 학점 (H06)
+  ge2025: &ge2025   # H06 p.20: 중점교양 (2025~2026학번)
+    성균인성·리더십: 2
+    고전·명저: 3
+    창의: 3
+    소통과사고: 4
+    글로벌: 4
+  ge2024: &ge2024   # H06 p.21 (2024학번): 균형 6 (2개 영역 이상)
+    성균인성·리더십: 2
+    고전·명저: 3
+    창의: 3
+    소통과사고: 4
+    글로벌: 4
+    균형교양: 6
+  ge2021: &ge2021   # H06 p.22 (2021~2023학번): 글로벌 6
+    성균인성·리더십: 2
+    고전·명저: 3
+    창의: 3
+    소통과사고: 4
+    글로벌: 6
+    균형교양: 6
+
+rules:
+  # ---------------------------------------------------------------- 소프트웨어학과 (소프트웨어융합대학)
+  - department: 소프트웨어학과
+    admissionYears: [2026, 2026]
+    label: 2026 대학요람·학과 졸업평가 지침 (단일전공 기준)
+    sourceUrl: https://www.skku.edu/_res/skku/etc/대학요람2026-ebook용.pdf
+    totalCredits: 130
+    categoryCredits:
+      전공코어: 21      # Y26 p.233, H06 p.38 (복수전공 21)
+      전공심화: 33      # (복수전공 15)
+      실험실습: 2       # (복수전공 2)
+      전공: 56          # (복수전공 38)
+      <<: *ge2025
+      인간/문화: 3      # H06 p.20 소프트웨어학: 인간/문화 3, 사회/역사 3, 자연/과학/기술 0
+      사회/역사: 3
+      자연과학기반: 18  # H06 p.20 + 공학교육인증: 자연과학기반 18 이상
+      DS기반: 9         # Y26 p.251 이수계열3 = DASF003 + DASF004 + DASF008
+    groups: *groups
+    requiredCourses:
+      - *english
+      - {code: DASF003, name: 공학컴퓨터프로그래밍}
+      - {code: DASF004, name: 프로그래밍기초와실습}
+      - {code: DASF008, name: 데이터분석과AI기초}
+      - *sw_core_basic
+    requiredChoices: [*writing, *sw_industry, *sw_10k]
+    recommendedCourses: *sw_recommended
+    doubleMajor: {전공코어: 21, 전공심화: 15, 실험실습: 2, 전공: 38}
+    checks: [*checks_base, *intl18, *sw_intern, *sw_dm_capstone]
+
+  - department: 소프트웨어학과
+    admissionYears: [2025, 2025]
+    label: 2025 학점이수표·2026 학사제도 안내·학과 졸업평가 지침 (단일전공 기준)
+    sourceUrl: https://ibook.skku.edu/Viewer/9Z7PQRUQAWJY
+    totalCredits: 130
+    categoryCredits:
+      전공코어: 21      # C25 p.230, H06 p.38
+      전공심화: 33
+      실험실습: 2
+      전공: 56
+      <<: *ge2025
+      인간/문화: 3
+      사회/역사: 3
+      자연과학기반: 18
+      DS기반: 9
+    groups: *groups
+    requiredCourses:
+      - *english
+      - {code: DASF003, name: 공학컴퓨터프로그래밍}
+      - {code: DASF004, name: 프로그래밍기초와실습}
+      - {code: DASF008, name: 데이터분석과AI기초}
+      - *sw_core_basic
+    requiredChoices: [*writing, *sw_industry, *sw_10k]
+    recommendedCourses: *sw_recommended
+    doubleMajor: {전공코어: 21, 전공심화: 15, 실험실습: 2, 전공: 38}
+    checks: [*checks_base, *intl18, *sw_intern, *sw_dm_capstone]
+    unverified: [DS기반 학점과 과목은 학번 구분이 없는 2026 학사제도 안내 표 값이에요 (2025학번 DS 이수표를 따로 찾지 못함)]
+
+  - department: 소프트웨어학과
+    admissionYears: [2024, 2024]
+    label: 2026 학사제도 안내 2024학번 이수표·학과 졸업평가 지침 (단일전공 기준)
+    sourceUrl: https://ibook.skku.edu/Viewer/2026skku06
+    totalCredits: 130
+    categoryCredits:
+      전공코어: 21      # H06 p.38 (2024~2026학번 표)
+      전공심화: 33
+      실험실습: 2
+      전공: 56
+      <<: *ge2024
+      자연과학기반: 18
+    groups: *groups
+    requiredCourses:
+      - *english
+      - *sw_core_basic   # SWG 제3조 6호·제9절 "2024학번부터 적용", SWR 24~25학번 로드맵
+    requiredChoices: [*writing, *sw_industry, *sw_10k]
+    areaSpread: *balanced2
+    recommendedCourses: *sw_recommended
+    doubleMajor: {전공코어: 21, 전공심화: 15, 실험실습: 2, 전공: 38}
+    checks: [*checks_base, *intl18, *sw_intern, *sw_dm_capstone]
+    unverified:
+      - 1만라인프로젝트 B학점 이상 조건은 지침 제37조(2024학번 이전)와 제38조(2024학번 이후)에 모두 걸쳐 있어 2024학번 적용 여부를 학과에 확인해야 해요
+      - DS교육과정 학점은 2024학번 표를 찾지 못해 계산에서 뺐어요
+
+  - department: 소프트웨어학과
+    admissionYears: [2022, 2023]
+    label: 2026 학사제도 안내 2021~2023학번 이수표·학과 졸업평가 지침 (단일전공 기준)
+    sourceUrl: https://ibook.skku.edu/Viewer/2026skku06
+    totalCredits: 130
+    categoryCredits: &sw2123_credits
+      전공코어: 33      # H06 p.40 (2021~2023학번 표: 33/33 · 21/3 · 2/2 · 56/38)
+      전공심화: 21
+      실험실습: 2
+      전공: 56
+      <<: *ge2021
+      자연과학기반: 18
+    groups: *groups
+    requiredCourses: [*english]   # SWR 21~23학번 로드맵: 기초필수 표시 없음
+    requiredChoices: [*writing, *sw_industry, *sw_10k]
+    areaSpread: *balanced2
+    recommendedCourses: *sw_recommended
+    doubleMajor: &sw2123_dm {전공코어: 33, 전공심화: 3, 실험실습: 2, 전공: 38}
+    checks:
+      - *checks_base
+      - *sw_intern
+      - 1만라인프로젝트 지정과목 2과목은 B학점(3.0) 이상이어야 해요 (지침 제37조)
+      - *sw_dm_capstone
+    unverified: [DS교육과정 학점은 2021~2023학번 표를 찾지 못해 계산에서 뺐어요]
+
+  - department: 소프트웨어학과
+    admissionYears: [2021, 2021]
+    label: 2026 학사제도 안내 2021~2023학번 이수표·학과 졸업평가 지침 (단일전공 기준)
+    sourceUrl: https://ibook.skku.edu/Viewer/2026skku06
+    totalCredits: 130
+    categoryCredits: *sw2123_credits
+    groups: *groups
+    requiredCourses: [*english]
+    requiredChoices: [*writing]
+    areaSpread: *balanced2
+    recommendedCourses: *sw_recommended
+    doubleMajor: *sw2123_dm
+    checks:
+      - *checks_base
+      - 학과 졸업평가 연구논문 또는 연구작품 (7~8학기, 지도교수 선정) (지침 제3조 2호)
+      - *sw_intern
+      - *sw_dm_capstone
+    unverified: [DS교육과정 학점은 2021~2023학번 표를 찾지 못해 계산에서 뺐어요]
+
+  # ---------------------------------------------------------------- 전자전기공학부 (정보통신대학)
+  - department: 전자전기공학부
+    admissionYears: [2026, 2026]
+    label: 2026 대학요람·학과 졸업요건 (단일전공 기준)
+    sourceUrl: https://www.skku.edu/_res/skku/etc/대학요람2026-ebook용.pdf
+    totalCredits: 130
+    categoryCredits:
+      전공코어: 33      # Y26 p.233, H06 p.38 (복수전공 27)
+      전공심화: 18      # (14)
+      실험실습: 6       # (4)
+      전공: 57          # (45)
+      <<: *ge2025
+      인간/문화: 3
+      사회/역사: 3
+      자연과학기반: 18
+      DS기반: 6         # Y26 p.251 이수계열2 = DASF003 + DASF008
+    groups: *groups
+    requiredCourses:
+      - *english
+      - {code: DASF003, name: 공학컴퓨터프로그래밍}
+      - {code: DASF008, name: 데이터분석과AI기초}
+      - *ee_abeek
+      - {code: ICE2016, name: 기초공학수학1}
+      - {code: ICE2017, name: 기초공학수학2}
+    requiredChoices:
+      - *writing
+      - *ee_logic
+      - {label: 미분적분학1·2 중 1과목, anyOf: [GEDB001, GEDB002, GEDB020, GEDB021]}
+      - {label: "일반물리학1·2, 일반화학1·2 중 1과목", anyOf: [GEDB008, GEDB010, GEDB012, GEDB014]}
+      - *ee_lab
+    recommendedCourses: *ee_recommended
+    doubleMajor: {전공코어: 27, 전공심화: 14, 실험실습: 4, 전공: 45}
+    checks: [*checks_base, *intl18, *ee_eval]
+    unverified: [고급일반물리학·고급일반화학은 학수번호를 찾지 못해 택1 목록에서 빠졌어요]
+
+  - department: 전자전기공학부
+    admissionYears: [2025, 2025]
+    label: 2025 학점이수표·학과 졸업요건 (단일전공 기준)
+    sourceUrl: https://eee.skku.edu/eee/dept_requirements.do
+    totalCredits: 130
+    categoryCredits:
+      전공코어: 33      # C25 p.230, EER 4. (2024~2025학번 33/27 · 18/14 · 6/4 · 57/45)
+      전공심화: 18
+      실험실습: 6
+      전공: 57
+      <<: *ge2025
+      인간/문화: 3
+      사회/역사: 3
+      자연과학기반: 18
+      DS기반: 6
+    groups: *groups
+    requiredCourses:
+      - *english
+      - {code: DASF008, name: 데이터분석과AI기초}
+      - *ee_abeek
+    requiredChoices:
+      - *writing
+      - *ee_logic
+      - {label: 공학컴퓨터프로그래밍·프로그래밍기초와실습 중 1과목, anyOf: [DASF003, DASF004]}
+      - {label: 기초공학수학1·2 중 1과목, anyOf: [ICE2016, ICE2017]}
+      - {label: 미분적분학1·2 중 1과목, anyOf: [GEDB001, GEDB002, GEDB020, GEDB021]}
+      - {label: "일반물리학1·2, 일반화학1·2 중 1과목", anyOf: [GEDB008, GEDB010, GEDB012, GEDB014]}
+      - *ee_lab
+    recommendedCourses: *ee_recommended
+    doubleMajor: {전공코어: 27, 전공심화: 14, 실험실습: 4, 전공: 45}
+    checks: [*checks_base, *intl18, *ee_eval]
+    unverified:
+      - DS기반 학점은 학번 구분이 없는 2026 학사제도 안내 표 값이에요 (2025학번 DS 이수표를 따로 찾지 못함)
+      - 고급일반물리학·고급일반화학은 학수번호를 찾지 못해 택1 목록에서 빠졌어요
+
+  - department: 전자전기공학부
+    admissionYears: [2024, 2024]
+    label: 2026 학사제도 안내 2024학번 이수표·학과 졸업요건 (단일전공 기준)
+    sourceUrl: https://eee.skku.edu/eee/dept_requirements.do
+    totalCredits: 130
+    categoryCredits:
+      전공코어: 33      # EER 4. (2024~2025학번), H06 p.38
+      전공심화: 18
+      실험실습: 6
+      전공: 57
+      <<: *ge2024
+      자연과학기반: 18  # EER 2. 3): 공학인증, 자연과학기반 18 이상
+    groups: *groups
+    requiredCourses: &ee_old_required   # EEM, R22~R24: 미적1·2, 프로그래밍 2과목, 기초공학수학1·2 모두 필수
+      - *english
+      - {code: GEDB001, name: 미분적분학1}
+      - {code: GEDB002, name: 미분적분학2}
+      - {code: DASF003, name: 공학컴퓨터프로그래밍}
+      - {code: DASF004, name: 프로그래밍기초와실습}
+      - {code: ICE2016, name: 기초공학수학1}
+      - {code: ICE2017, name: 기초공학수학2}
+      - *ee_abeek
+    requiredChoices: &ee_old_choices
+      - *ee_logic
+      - {label: 일반물리학1·2 중 1과목, anyOf: [GEDB008, GEDB010]}
+      - {label: 일반화학1·2 중 1과목, anyOf: [GEDB012, GEDB014]}
+      - *ee_lab
+    areaSpread: *balanced2
+    recommendedCourses: *ee_recommended
+    doubleMajor: {전공코어: 27, 전공심화: 14, 실험실습: 4, 전공: 45}
+    checks: [*checks_base, *intl18, *ee_eval, *ee_old_ds]
+    unverified: &ee_old_unverified
+      - AI기초와활용·데이터분석기초는 지금 데이터분석과AI기초(DASF008)로 개설돼 대체 인정 여부를 학과에 확인해야 해서 DS 학점은 계산에서 뺐어요
+
+  - department: 전자전기공학부
+    admissionYears: [2021, 2023]
+    label: 2026 학사제도 안내 2021~2023학번 이수표·학과 졸업요건 (단일전공 기준)
+    sourceUrl: https://eee.skku.edu/eee/dept_requirements.do
+    totalCredits: 130
+    categoryCredits:
+      전공코어: 34      # EER 4., H06 p.40 (2021~2023학번 34/28 · 21/14 · 8/4 · 63/46)
+      전공심화: 21
+      실험실습: 8
+      전공: 63
+      <<: *ge2021
+      자연과학기반: 18
+    groups: *groups
+    requiredCourses: *ee_old_required   # 2021: EEM, 2022~2023: R22/R23 (같은 공학인증 필수)
+    requiredChoices: *ee_old_choices
+    areaSpread: *balanced2
+    recommendedCourses: *ee_recommended
+    doubleMajor: {전공코어: 28, 전공심화: 14, 실험실습: 4, 전공: 46}
+    checks: [*checks_base, *ee_eval, *ee_old_ds]
+    unverified: *ee_old_unverified
+
+  # ---------------------------------------------------------------- 경영학과 (경영대학)
+  - department: 경영학과
+    admissionYears: [2026, 2026]
+    label: 2026 대학요람·학과 공지 (단일전공 기준)
+    sourceUrl: https://www.skku.edu/_res/skku/etc/대학요람2026-ebook용.pdf
+    totalCredits: 120
+    categoryCredits:
+      전공코어: 33      # Y26 p.233, H06 p.38, BZC 2024학번~ (복수전공 33)
+      전공심화: 18      # (9)
+      전공: 51          # (42)
+      <<: *ge2025
+      인간/문화: 3      # H06 p.20 경영학: 인간/문화 3, 사회/역사 0, 자연/과학/기술 3
+      자연/과학/기술: 3
+      기반교양: 9       # 인문사회과학기반/자연과학기반 구분 없이 9
+      DS기반: 6         # Y26 p.251 이수계열1 = DASF007 + DASF008
+    groups: *groups
+    requiredCourses:
+      - *english
+      - {code: DASF007, name: 문제해결과컴퓨팅사고}
+      - {code: DASF008, name: 데이터분석과AI기초}
+      - *biz_core
+    requiredChoices: [*writing]
+    doubleMajor: {전공코어: 33, 전공심화: 9, 전공: 42}
+    checks: [*checks_base, *intl18, *biz_eval]
+
+  - department: 경영학과
+    admissionYears: [2025, 2025]
+    label: 2025 학점이수표·학과 공지 (단일전공 기준)
+    sourceUrl: https://ibook.skku.edu/Viewer/9Z7PQRUQAWJY
+    totalCredits: 120
+    categoryCredits:
+      전공코어: 33      # C25 p.229, BZC
+      전공심화: 18
+      전공: 51
+      <<: *ge2025
+      인간/문화: 3
+      자연/과학/기술: 3
+      기반교양: 9
+      DS기반: 6
+    groups: *groups
+    requiredCourses:
+      - *english
+      - {code: DASF007, name: 문제해결과컴퓨팅사고}
+      - {code: DASF008, name: 데이터분석과AI기초}
+      - *biz_core
+    requiredChoices: [*writing]
+    doubleMajor: {전공코어: 33, 전공심화: 9, 전공: 42}
+    checks: [*checks_base, *intl18, *biz_eval]
+    unverified: [DS기반 학점과 과목은 학번 구분이 없는 2026 학사제도 안내 표 값이에요 (2025학번 DS 이수표를 따로 찾지 못함)]
+
+  - department: 경영학과
+    admissionYears: [2024, 2024]
+    label: 2026 학사제도 안내 2024학번 이수표·학과 공지 (단일전공 기준)
+    sourceUrl: https://biz.skku.edu/bizskk/notice.do?mode=view&articleNo=200616
+    totalCredits: 120
+    categoryCredits:
+      전공코어: 33      # BZC 2024학번~, H06 p.38
+      전공심화: 18
+      전공: 51
+      <<: *ge2024
+      기반교양: 9
+    groups: *groups
+    requiredCourses: [*english, *biz_core]
+    areaSpread: *balanced2
+    doubleMajor: {전공코어: 33, 전공심화: 9, 전공: 42}
+    checks: [*checks_base, *intl18, *biz_eval]
+    unverified: [DS교육과정 학점은 2024학번 표를 찾지 못해 계산에서 뺐어요]
+
+  - department: 경영학과
+    admissionYears: [2021, 2023]
+    label: 2026 학사제도 안내 2021~2023학번 이수표·학과 공지 (단일전공 기준)
+    sourceUrl: https://biz.skku.edu/bizskk/notice.do?mode=view&articleNo=200616
+    totalCredits: 120
+    categoryCredits:
+      전공코어: 33      # BZC 2021~2023학번, H06 p.40 (33/33 · 27/9 · 60/42)
+      전공심화: 27
+      전공: 60
+      <<: *ge2021
+      기반교양: 9
+    groups: *groups
+    requiredCourses: [*english, *biz_core]
+    areaSpread: *balanced2
+    doubleMajor: {전공코어: 33, 전공심화: 9, 전공: 42}
+    checks:
+      - *checks_base
+      - *biz_eval
+      - "심화형 복수전공(2021~2023학번)이면 전공코어 33 · 전공심화 18 · 전공 51"
+    unverified: [DS교육과정 학점은 2021~2023학번 표를 찾지 못해 계산에서 뺐어요]

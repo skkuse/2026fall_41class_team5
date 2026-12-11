@@ -1,0 +1,15 @@
+cardId: 1
+category: 수강신청
+title: 수강신청과 수강정정
+status: ok
+updatedDaysAgo: 2
+changeSummary: 수강정정 기간이 하루 늘어났어요.
+body: |
+  수강신청은 GLS에서 학년별 일정에 맞춰 진행해요 [1].
+  미리 책가방에 담아 두면 신청 당일 훨씬 빨라요 [2].
+sourceUrls:
+  - https://demo.skku.edu/notice/5504
+  - https://www.skku.edu/guide/bookbag
+checklist:
+  - {itemId: 1, title: 수강신청 일정 확인, dueInDays: 3}
+  - {itemId: 2, title: 책가방 담기, dueInDays: 5}

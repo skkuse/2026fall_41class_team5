@@ -1,0 +1,38 @@
+@import 'tailwindcss';
+
+/* Design tokens (P3 owns). Use these, never raw hex, in feature code. */
+@theme {
+  --color-canvas: #f7f8f4;
+  --color-surface: #fffefb;
+  --color-line: #e2e8d8;
+  --color-muted: #77837c;
+  --color-ink: #1b2b24;
+  --color-brand: #163e36;
+  --color-brand-soft: #edf0e6;
+  --color-accent: #345944;
+  --color-danger: #b3402a;
+  --color-warn: #b7791f;
+  /* Beta decoration colours (directive section 2). Use with dark text only. */
+  --color-sage: #a8c5a0;
+  --color-gold: #e9b86c;
+  --font-sans: 'Pretendard Variable', Pretendard, system-ui, -apple-system, 'Apple SD Gothic Neo',
+    sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+/* Interactive controls remain comfortable on touch screens (WCAG 2.5.8 target size). */
+button,
+input[type='checkbox'],
+input[type='radio'] {
+  min-height: 2.75rem;
+}

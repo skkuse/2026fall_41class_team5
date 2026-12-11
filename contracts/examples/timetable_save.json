@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/v1/timetables/7001/save",
+    "body": {}
+  },
+  "status": 200,
+  "response": {
+    "timetableId": 7001,
+    "isSaved": true,
+    "savedAt": "2026-12-03T00:01:12+09:00"
+  }
+}

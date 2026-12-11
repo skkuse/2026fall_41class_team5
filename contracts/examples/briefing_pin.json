@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "PUT",
+    "path": "/api/v1/briefings/5501/pin",
+    "body": {
+      "pinned": true
+    }
+  },
+  "status": 200,
+  "response": {
+    "briefingId": 5501,
+    "isPinned": true,
+    "alertOffsets": [
+      "D-3",
+      "D-1"
+    ]
+  }
+}

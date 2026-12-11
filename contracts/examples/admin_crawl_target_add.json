@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/v1/admin/crawl-targets",
+    "body": {
+      "name": "장학 공지 게시판",
+      "url": "https://www.skku.edu/skku/campus/support/scholarship.do",
+      "type": "notice_board",
+      "interval": "6h"
+    }
+  },
+  "status": 201,
+  "response": {
+    "targetId": 101
+  }
+}

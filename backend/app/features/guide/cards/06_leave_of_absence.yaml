@@ -1,0 +1,12 @@
+cardId: 6
+category: 학사
+title: 휴학과 복학 신청
+status: ok
+updatedDaysAgo: 30
+body: |
+  휴학과 복학은 신청 기간 안에 학사 시스템에서 신청해요 [1].
+  군 휴학은 증빙 서류가 필요해요 [2].
+sourceUrls:
+  - https://demo.skku.edu/notice/5512
+  - https://www.skku.edu/guide/leave
+checklist: []

@@ -1,0 +1,25 @@
+{
+  "request": {
+    "method": "PUT",
+    "path": "/api/v1/admin/review-cases/42",
+    "body": {
+      "result": "add_knowledge",
+      "addedSources": [
+        "http://dead.invalid/x"
+      ]
+    }
+  },
+  "status": 422,
+  "response": {
+    "error": {
+      "code": "SOURCE_UNREACHABLE",
+      "message": "추가한 URL에 접근할 수 없어요.",
+      "fields": [
+        {
+          "field": "addedSources.0",
+          "message": "접근할 수 없는 주소예요."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,104 @@
+/* Mascot and illustration styles copied from design/design.css. */
+.art-campus {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.cl-mascot {
+  position: absolute;
+  right: 28px;
+  bottom: 13px;
+  width: 82px;
+  height: 112px;
+  filter: drop-shadow(0 8px 6px color-mix(in srgb, #153e35 20%, transparent));
+}
+.mascot-antenna {
+  position: absolute;
+  width: 3px;
+  height: 15px;
+  background: #d8e69d;
+  left: 39px;
+  top: 0;
+}
+.mascot-antenna:after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #d8e69d;
+  top: -5px;
+  left: -2px;
+}
+.mascot-head {
+  position: absolute;
+  left: 8px;
+  top: 12px;
+  width: 67px;
+  height: 50px;
+  border-radius: 24px 24px 18px 18px;
+  background: #fffefb;
+  border: 3px solid #d7e1ca;
+}
+.mascot-head i {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: #31594b;
+  border-radius: 50%;
+  top: 18px;
+}
+.mascot-head i:first-child {
+  left: 17px;
+}
+.mascot-head i:nth-child(2) {
+  right: 17px;
+}
+.mascot-head b {
+  position: absolute;
+  width: 16px;
+  height: 7px;
+  border-bottom: 2px solid #d97759;
+  border-radius: 50%;
+  left: 23px;
+  top: 31px;
+}
+.mascot-ear {
+  position: absolute;
+  top: 26px;
+  width: 12px;
+  height: 20px;
+  border-radius: 50%;
+  background: #d8e69d;
+  border: 2px solid #fffefb;
+}
+.mascot-ear.left {
+  left: 1px;
+}
+.mascot-ear.right {
+  right: 1px;
+}
+.mascot-body {
+  position: absolute;
+  left: 14px;
+  top: 62px;
+  width: 55px;
+  height: 45px;
+  border-radius: 18px 18px 11px 11px;
+  background: #d8e69d;
+  border: 3px solid #fffefb;
+}
+.mascot-body i {
+  position: absolute;
+  width: 10px;
+  height: 14px;
+  border-radius: 8px;
+  background: #fffefb;
+  bottom: 8px;
+}
+.mascot-body i:first-child {
+  left: 11px;
+}
+.mascot-body i:last-child {
+  right: 11px;
+}

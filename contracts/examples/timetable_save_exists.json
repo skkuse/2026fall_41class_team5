@@ -1,0 +1,14 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/v1/timetables/7002/save",
+    "body": {}
+  },
+  "status": 409,
+  "response": {
+    "error": {
+      "code": "SAVED_TIMETABLE_EXISTS",
+      "message": "이미 저장한 시간표가 있어요. 덮어쓸까요, 추가할까요?"
+    }
+  }
+}

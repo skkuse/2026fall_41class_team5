@@ -1,0 +1,28 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/notifications",
+    "body": null
+  },
+  "status": 200,
+  "response": {
+    "notifications": [
+      {
+        "notificationId": 550103,
+        "title": "[D-3] 2027학년도 1학기 국가장학금 신청",
+        "body": "마감까지 3일 남았어요.",
+        "targetType": "notice",
+        "targetId": 5501,
+        "offset": "D-3",
+        "sentAt": "2026-12-03T08:00:00+09:00",
+        "readAt": null
+      }
+    ],
+    "unreadCount": 1,
+    "notifyOffsets": [
+      "D-3",
+      "D-1"
+    ],
+    "mock": true
+  }
+}

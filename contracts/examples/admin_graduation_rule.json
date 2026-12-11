@@ -1,0 +1,31 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/admin/graduation-rules?department=소프트웨어학과&admissionYear=2027",
+    "body": null
+  },
+  "status": 200,
+  "response": {
+    "department": "소프트웨어학과",
+    "admissionYear": 2027,
+    "totalCredits": 130,
+    "categoryCredits": {
+      "전공핵심": 30,
+      "전공심화": 42,
+      "교양": 36
+    },
+    "requiredCourses": [
+      "SWE2001",
+      "SWE2015"
+    ],
+    "recommendedCourses": {
+      "1-1": [
+        "GEDT001"
+      ]
+    },
+    "sourceUrl": "https://www.skku.edu/skku/edu/bachelor/graduation.do",
+    "ruleId": 5,
+    "updatedAt": "2026-11-20T10:00:00+09:00",
+    "mock": true
+  }
+}

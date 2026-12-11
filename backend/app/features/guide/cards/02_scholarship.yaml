@@ -1,0 +1,14 @@
+cardId: 2
+category: 장학
+title: 국가장학금 신청 방법
+status: ok
+updatedDaysAgo: 20
+body: |
+  한국장학재단에서 1차 신청 기간 안에 신청해야 해요 [1].
+  가구원 동의와 서류 제출도 함께 확인하세요 [2].
+sourceUrls:
+  - https://demo.skku.edu/notice/5501
+  - https://www.kosaf.go.kr
+checklist:
+  - {itemId: 3, title: 국가장학금 1차 신청, dueInDays: 10}
+  - {itemId: 4, title: 가구원 동의 완료, dueInDays: 12}

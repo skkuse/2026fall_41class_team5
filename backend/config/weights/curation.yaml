@@ -1,0 +1,53 @@
+# Today's Pick ranking weights (briefing). Tunable without code changes (NFR-MNT-03; SDD 5.2.x names a weights file).
+# SRS/SDD fix NO numbers for notice ranking. Labels: spec | plan-derived | heuristic. Rationale in
+# docs/audit/personalization.md, section "Briefing weights".
+provenance:
+  score.imminence: plan-derived
+  score.target: plan-derived
+  score.interest: plan-derived
+  score.trend: plan-derived
+  score.viewed: plan-derived
+  imminence_window_days: heuristic     # plan says 14 days; 30 kept from the first implementation, not changed without approval
+  freshness_days: heuristic
+  target.*: heuristic                  # department/college/school-wide levels are invented
+  interest.*: heuristic                # title/body match strengths are invented
+  interest.learned_full_weight: heuristic  # = preference.yaml onboarding.interests seed, so a learned topic at that
+                                       # weight counts like an onboarding interest
+  reasons.*: heuristic                 # when a feature may be named in the reason text
+  daily.*: heuristic                   # NFR-PER-11 only bounds the batch (done before 07:00); one run a day is the
+                                       # P2 schedule proposal (docs/worklogs/p2/roadmap.md), pending team approval
+score:
+  imminence: 0.35
+  target: 0.25
+  interest: 0.25
+  trend: 0.15
+  viewed: 0.30                         # subtracted
+imminence_window_days: 30
+freshness_days: 30                     # trend = freshness of posted_at: 1 - age/freshness_days
+target:                                # audience match levels (scope source: config/registry/sources.json)
+  department: 1.0
+  college: 0.8
+  school: 0.4                          # school-wide notice, or user's department/college unknown (neutral)
+interest:
+  neutral: 0.3                         # user has no interests
+  none: 0.1                            # interests set, nothing matches
+  title: 0.7                           # best match found in title
+  body: 0.55                           # best match only in body text
+  extra: 0.15                          # per additional matched interest, capped at 1.0
+  learned_full_weight: 0.4             # learned tag weight (shared preference memory) that counts as a full interest
+reasons:
+  target_min: 0.5                      # "내 학과/단과대" only when target >= this (school-wide 0.4 is never named)
+  interest_min: 0.5
+  trend_min: 0.5
+daily:                                 # daily Today's Pick (CP_BRIEFING_DAILY=1; app/features/briefing/schedule.py)
+  run_at: "05:00"                      # KST: collect notices, then save each active user's list
+  publish_at: "06:00"                  # KST: the new list replaces yesterday's; before it, yesterday's is current
+  collect_every_hours: 24              # 6 = NFR-PER-13 boards; extra slots only collect, lists still change at run_at
+  active_days: 14                      # lists are made for users who opened Today's Pick within this many days
+  keep_days: 7                         # saved lists kept per user
+  crawl_limit: 20                      # newest items per board (crawler maximum)
+  crawl_budget: 200                    # requests per run; fetcher waits >= 2 s and stops on 403/429/503
+  crawl_timeout_s: 1800                # the lists are made even if collection is cut off
+  llm_max_calls: 80                    # LLM card summaries per run, one per new notice text (DG-4 opt-in; ~62 first)
+  llm_input_chars: 3000                # masked notice text sent per call (body median ~900, p90 ~3,500 chars)
+  llm_max_errors: 3                    # API errors before a run stops asking; cards keep the extract

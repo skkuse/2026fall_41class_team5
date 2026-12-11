@@ -1,0 +1,30 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/guide/checklist",
+    "body": null
+  },
+  "status": 200,
+  "response": {
+    "items": [
+      {
+        "itemId": 7,
+        "title": "학생증 발급",
+        "deadline": "2026-12-08",
+        "done": false
+      },
+      {
+        "itemId": 8,
+        "title": "수강정정 확인",
+        "deadline": "2026-12-05",
+        "done": false
+      },
+      {
+        "itemId": 9,
+        "title": "국가장학금 신청",
+        "deadline": "2026-12-06",
+        "done": false
+      }
+    ]
+  }
+}

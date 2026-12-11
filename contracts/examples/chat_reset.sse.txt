@@ -1,0 +1,21 @@
+event: status
+data: {"stage":"searching","detail":"학교 자료를 찾고 있어요"}
+
+event: delta
+data: {"text":"잘못된 문장이 섞인 초안입니다 [9]."}
+
+event: status
+data: {"stage":"retrying","detail":"검증에 실패해 다시 작성하고 있어요"}
+
+event: reset
+data: {}
+
+event: status
+data: {"stage":"verifying","detail":"공식 출처를 확인하고 있어요"}
+
+event: delta
+data: {"text":"수강신청은 GLS에서 학년별 일정에 맞춰 진행해요 [1]."}
+
+event: done
+data: {"chatId":5,"status":"answered","sources":[{"title":"국가장학금 신청 안내","url":"https://demo.skku.edu/notice/5501","postedAt":"2026-11-20"}],"department":null,"deadline":null,"deadlineNoticeId":null}
+

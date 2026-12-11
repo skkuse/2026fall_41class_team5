@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/activities/88",
+    "body": null
+  },
+  "status": 200,
+  "response": {
+    "activityId": 88,
+    "name": "AI 연구 동아리",
+    "category": "club",
+    "division": "science_tech",
+    "campus": "natural",
+    "description": "매주 논문을 읽고 작은 프로젝트를 만들어요.",
+    "meetingInfo": "학생회관 301호, 목요일 18시",
+    "recruitStart": "2026-11-30",
+    "recruitEnd": "2026-12-11",
+    "applyUrl": "https://www.instagram.com/skku_demo",
+    "myFeedback": "save"
+  }
+}

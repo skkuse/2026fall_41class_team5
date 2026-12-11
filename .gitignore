@@ -1,0 +1,31 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+private_data/
+.DS_Store
+.spec-cache/
+.outbox/
+# database snapshots hold personal data (scripts/db_backup.py)
+backups/
+*.sqlite.restoring
+*.partial
+# symlinked venv / node_modules in worktrees (the trailing-slash patterns above do not match links)
+.venv
+node_modules

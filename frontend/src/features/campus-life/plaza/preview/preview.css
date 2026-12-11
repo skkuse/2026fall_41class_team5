@@ -1,0 +1,217 @@
+.mp-panel {
+  display: flex;
+  flex-direction: column;
+}
+/* Fills the content area; the desktop sidebar and the mobile tab bar stay in place. */
+.mp-immersive {
+  position: fixed;
+  inset: 0 0 3.6rem 0;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-canvas);
+}
+@media (min-width: 64rem) {
+  .mp-immersive {
+    inset: 0 0 0 15rem;
+  }
+}
+.mp-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.5rem;
+}
+.mp-search {
+  position: relative;
+  width: 100%;
+}
+.mp-results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-top: 0.25rem;
+}
+.mp-tools {
+  display: flex;
+  gap: 0.25rem;
+  border-radius: 9999px;
+}
+/* On wider screens the controls float over the sky so the whole map fits one screen. */
+@media (min-width: 48rem) {
+  .mp-toolbar {
+    position: absolute;
+    inset: 0 0 auto 0;
+    z-index: 1;
+    pointer-events: none;
+  }
+  .mp-search {
+    order: 1;
+    width: auto;
+    flex: 0 1 18rem;
+    margin: 0 auto;
+    pointer-events: auto;
+  }
+  .mp-results {
+    position: absolute;
+    inset: 100% 0 auto 0;
+    padding: 0.35rem;
+    border-radius: 1rem;
+    background: rgb(255 255 255 / 0.96);
+    box-shadow: 0 6px 16px rgb(0 0 0 / 0.2);
+  }
+  .mp-zooms {
+    order: 2;
+  }
+  .mp-tools {
+    pointer-events: auto;
+    padding: 0.2rem;
+    background: rgb(255 255 255 / 0.88);
+    box-shadow: 0 2px 8px rgb(0 0 0 / 0.18);
+  }
+}
+.mp-body-fill {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  flex-direction: column;
+}
+.mp-stage {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+.mp-stage-map {
+  aspect-ratio: 1672 / 941;
+}
+.mp-stage-focus {
+  aspect-ratio: 1672 / 941;
+}
+@media (max-width: 40rem) {
+  .mp-stage-focus {
+    aspect-ratio: 4 / 5;
+  }
+}
+.mp-stage-fill {
+  flex: 1;
+  min-height: 0;
+}
+.mp-svg {
+  display: block;
+  position: absolute;
+  inset: 0;
+  cursor: grab;
+  user-select: none;
+}
+.mp-area {
+  fill: transparent;
+  stroke: transparent;
+  stroke-width: 3;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  cursor: pointer;
+  outline: none;
+  transition:
+    fill 0.2s ease,
+    stroke 0.2s ease,
+    filter 0.2s ease;
+}
+.mp-area:hover,
+.mp-area:focus-visible {
+  fill: rgb(74 222 128 / 0.12);
+  stroke: #8df0b0;
+  filter: drop-shadow(0 0 4px #16a34a);
+}
+.mp-area-debug {
+  fill: rgb(255 0 170 / 0.2);
+  stroke: #c4007f;
+}
+.mp-area-on,
+.mp-area-on:hover {
+  fill: rgb(74 222 128 / 0.2);
+  stroke: #4ade80;
+  filter: drop-shadow(0 0 6px #15803d);
+}
+.mp-debug {
+  pointer-events: none;
+}
+.mp-debug circle {
+  fill: #0057ff;
+  stroke: #fff;
+  vector-effect: non-scaling-stroke;
+}
+.mp-debug text {
+  font: 700 12px sans-serif;
+  fill: #8a0059;
+  paint-order: stroke;
+  stroke: #fff;
+  stroke-width: 3;
+}
+.mp-shadow {
+  fill: url(#mp-ground);
+}
+.mp-stop-core {
+  stop-color: #0b1f18;
+  stop-opacity: 0.55;
+}
+.mp-stop-soft {
+  stop-color: #0b1f18;
+  stop-opacity: 0.28;
+}
+.mp-stop-out {
+  stop-color: #0b1f18;
+  stop-opacity: 0;
+}
+.mp-me {
+  fill: none;
+  stroke: #7bf1a8;
+  stroke-width: 2.5;
+}
+.mp-labels {
+  pointer-events: none;
+  font-family: inherit;
+}
+.mp-labels text {
+  text-anchor: middle;
+}
+.mp-name {
+  fill: rgb(23 40 34 / 0.86);
+}
+.mp-name-text {
+  font-size: 11px;
+  font-weight: 600;
+  fill: #fff;
+}
+.mp-bubble {
+  fill: #fff;
+  stroke: rgb(23 63 50 / 0.25);
+  filter: drop-shadow(0 2px 3px rgb(0 0 0 / 0.25));
+}
+.mp-bubble-text {
+  font-size: 12px;
+  fill: #1c2b25;
+}
+.mp-title {
+  fill: #173f32;
+  stroke: #4ade80;
+}
+.mp-title-text {
+  font-size: 12px;
+  font-weight: 700;
+  fill: #fff;
+}
+.mp-count {
+  fill: #15803d;
+  stroke: #fff;
+}
+.mp-count-text {
+  font-size: 11px;
+  font-weight: 700;
+  fill: #fff;
+}
+/* In immersive mode the panel scrolls on its own so the map keeps most of the screen. */
+.mp-dock {
+  max-height: 34vh;
+  overflow-y: auto;
+}

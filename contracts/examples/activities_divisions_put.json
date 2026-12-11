@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "PUT",
+    "path": "/api/v1/activities/club-divisions",
+    "body": {
+      "divisions": [
+        "science_tech"
+      ]
+    }
+  },
+  "status": 200,
+  "response": {
+    "divisions": [
+      "science_tech"
+    ],
+    "preferenceInitialized": true
+  }
+}

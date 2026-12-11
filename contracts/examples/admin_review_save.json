@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "PUT",
+    "path": "/api/v1/admin/review-cases/41",
+    "body": {
+      "result": "add_knowledge",
+      "note": "출처 보강",
+      "addedSources": [
+        "https://demo.skku.edu/notice/5501"
+      ]
+    }
+  },
+  "status": 200,
+  "response": {
+    "caseId": 41,
+    "status": "done",
+    "reviewedAt": "2026-12-08T01:19:52+09:00",
+    "reindexRunId": 1202
+  }
+}

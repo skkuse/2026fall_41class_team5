@@ -1,0 +1,590 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "publisher": "성균관대학교",
+    "year": 2026,
+    "verifiedOn": "2026-12-09",
+    "urls": [
+      "https://www.skku.edu/skku/campus/activities/council_01.do",
+      "https://www.skku.edu/skku/campus/activities/council_02.do"
+    ]
+  },
+  "conventions": {
+    "id": "캠퍼스와 부서의 고유 키. 인문사회과학캠퍼스는 30001부터, 자연과학캠퍼스는 30101부터 부여.",
+    "officialChannels": "캠퍼스 총학생회 공용 채널. listed_term_unverified는 대학 공식 소개에 게시된 주소이며 현재 기수의 SNS 계정인지 확인하지 못했음을 뜻함.",
+    "interestTags": "온보딩 선택지 ID. 담당 업무로 직접 연결할 수 있는 태그가 없으면 빈 배열."
+  },
+  "departments": [
+    {
+      "id": 30001,
+      "name": "사무총괄국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "humanities",
+      "councilType": "general_student_council",
+      "description": "총학생회의 사무와 예산을 총괄합니다.",
+      "responsibilities": [
+        "전체 사업의 진행 상황 검토",
+        "공문과 기록 보관",
+        "총학생회 예산 집행"
+      ],
+      "interestTags": [],
+      "tagEvidence": {},
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__hssc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_01.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30002,
+      "name": "인사운영국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "humanities",
+      "councilType": "general_student_council",
+      "description": "중앙집행위원회 인사와 학생사회 소통을 담당합니다.",
+      "responsibilities": [
+        "중앙집행위원회 인사 관리",
+        "회의록 작성과 보관",
+        "학생사회와의 소통 사업"
+      ],
+      "interestTags": [],
+      "tagEvidence": {},
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__hssc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_01.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30003,
+      "name": "학사정책국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "humanities",
+      "councilType": "general_student_council",
+      "description": "학생 의견을 모아 학사 및 교육 정책을 학교와 논의합니다.",
+      "responsibilities": [
+        "학사 제도와 교육 정책 협의",
+        "등록금 사용에 대한 학생 의견 전달",
+        "학교와 소통하고 학사 관련 불편 접수"
+      ],
+      "interestTags": [],
+      "tagEvidence": {},
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__hssc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_01.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30004,
+      "name": "문화기획국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "humanities",
+      "councilType": "general_student_council",
+      "description": "학생 문화 프로그램과 콘텐츠를 기획합니다.",
+      "responsibilities": [
+        "문화 사업 기획과 운영",
+        "온라인·오프라인 문화 콘텐츠 제작 기획 및 조율"
+      ],
+      "interestTags": [
+        "arts_culture"
+      ],
+      "tagEvidence": {
+        "arts_culture": "문화 사업과 온·오프라인 문화콘텐츠를 직접 기획하고 운영합니다."
+      },
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__hssc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_01.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30005,
+      "name": "인권복지국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "humanities",
+      "councilType": "general_student_council",
+      "description": "학생 복지와 인권 증진 사업을 추진합니다.",
+      "responsibilities": [
+        "학생 복지 공약과 사업 관리",
+        "학생 인권 증진 활동",
+        "캠퍼스 시설과 안전 환경 개선"
+      ],
+      "interestTags": [],
+      "tagEvidence": {},
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__hssc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_01.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30006,
+      "name": "대외협력국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "humanities",
+      "councilType": "general_student_council",
+      "description": "행사 협찬과 학생 대상 제휴 사업을 운영합니다.",
+      "responsibilities": [
+        "대동제와 ESKARA의 기업 프로모션 유치",
+        "SKKU TOWN 인근 상권 제휴",
+        "간식 배부와 공동구매 등 협력 사업"
+      ],
+      "interestTags": [],
+      "tagEvidence": {},
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__hssc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_01.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30007,
+      "name": "디자인홍보국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "humanities",
+      "councilType": "general_student_council",
+      "description": "총학생회 사업을 시각 자료로 만들고 대외적으로 알립니다.",
+      "responsibilities": [
+        "사업의 시각 표현 기획",
+        "공식 창구를 통한 홍보",
+        "홍보물 디자인 및 제작과 브랜딩 관리"
+      ],
+      "interestTags": [
+        "art"
+      ],
+      "tagEvidence": {
+        "art": "시각 디자인을 담당하며 홍보물 제작 또는 시각 브랜딩을 수행합니다."
+      },
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__hssc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_01.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30008,
+      "name": "미디어콘텐츠국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "humanities",
+      "councilType": "general_student_council",
+      "description": "홍보 영상과 온라인 콘텐츠를 제작하고 SNS를 운영합니다.",
+      "responsibilities": [
+        "총학생회 주관 사업의 영상 제작",
+        "학생 대상 온라인 콘텐츠 제작",
+        "총학생회 SNS 활성화"
+      ],
+      "interestTags": [],
+      "tagEvidence": {},
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__hssc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_01.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30009,
+      "name": "사회교류국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "humanities",
+      "councilType": "general_student_council",
+      "description": "동문 교류와 졸업 관련 사업을 운영합니다.",
+      "responsibilities": [
+        "예비군 대상 조식 제공",
+        "동문 대상 사업과 소통",
+        "학위복 대여, 졸업 앨범 업체 선정과 배부 등 졸업 사업"
+      ],
+      "interestTags": [],
+      "tagEvidence": {},
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__hssc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_01.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30101,
+      "name": "사무총괄국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "natural",
+      "councilType": "general_student_council",
+      "description": "총학생회의 사무와 예산을 총괄합니다.",
+      "responsibilities": [
+        "전체 사업의 진행 상황 검토",
+        "공문과 기록 보관",
+        "총학생회 예산 집행"
+      ],
+      "interestTags": [],
+      "tagEvidence": {},
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__nsc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_02.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30102,
+      "name": "인사운영국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "natural",
+      "councilType": "general_student_council",
+      "description": "중앙집행위원회 인사와 명절 귀향·귀경 버스 사업을 담당합니다.",
+      "responsibilities": [
+        "중앙집행위원회 인사 관리",
+        "회의록 작성과 보관",
+        "명절 귀향·귀경 버스 운영"
+      ],
+      "interestTags": [],
+      "tagEvidence": {},
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__nsc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_02.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30103,
+      "name": "학사정책국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "natural",
+      "councilType": "general_student_council",
+      "description": "학생 의견을 모아 학사 및 교육 정책을 학교와 논의합니다.",
+      "responsibilities": [
+        "학사 제도와 교육 정책 협의",
+        "등록금 사용에 대한 학생 의견 전달",
+        "학교와 소통하고 학사 관련 불편 접수"
+      ],
+      "interestTags": [],
+      "tagEvidence": {},
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__nsc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_02.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30104,
+      "name": "문화기획국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "natural",
+      "councilType": "general_student_council",
+      "description": "학생 문화 프로그램과 콘텐츠를 기획합니다.",
+      "responsibilities": [
+        "문화 사업 기획과 운영",
+        "온라인·오프라인 문화 콘텐츠 제작 기획 및 조율"
+      ],
+      "interestTags": [
+        "arts_culture"
+      ],
+      "tagEvidence": {
+        "arts_culture": "문화 사업과 온·오프라인 문화콘텐츠를 직접 기획하고 운영합니다."
+      },
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__nsc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_02.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30105,
+      "name": "대외협력국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "natural",
+      "councilType": "general_student_council",
+      "description": "외부 단체와 제휴하고 학생 대상 멤버십을 운영합니다.",
+      "responsibilities": [
+        "기업 프로모션 확보",
+        "KINGOPASS 학생 멤버십 운영",
+        "외부 단체에 협력 제안"
+      ],
+      "interestTags": [],
+      "tagEvidence": {},
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__nsc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_02.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30106,
+      "name": "인권복지국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "natural",
+      "councilType": "general_student_council",
+      "description": "학생 복지와 인권 증진 사업을 추진합니다.",
+      "responsibilities": [
+        "학생 복지 공약과 사업 관리",
+        "학생 인권 증진 활동",
+        "캠퍼스 시설과 안전 환경 개선"
+      ],
+      "interestTags": [],
+      "tagEvidence": {},
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__nsc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_02.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30107,
+      "name": "디자인홍보국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "natural",
+      "councilType": "general_student_council",
+      "description": "사업의 시각 표현과 총학생회 브랜드를 관리합니다.",
+      "responsibilities": [
+        "총학생회 사업의 시각 자료 기획",
+        "공식 대외 소통 창구를 통한 홍보",
+        "브랜딩 사업 총괄"
+      ],
+      "interestTags": [
+        "art"
+      ],
+      "tagEvidence": {
+        "art": "시각 디자인을 담당하며 홍보물 제작 또는 시각 브랜딩을 수행합니다."
+      },
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__nsc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_02.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30108,
+      "name": "미디어콘텐츠국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "natural",
+      "councilType": "general_student_council",
+      "description": "총학생회 사업 콘텐츠를 제작하고 공식 웹사이트를 운영합니다.",
+      "responsibilities": [
+        "총학생회 사업 소개용 미디어 제작",
+        "총학생회 공식 홈페이지 관리"
+      ],
+      "interestTags": [],
+      "tagEvidence": {},
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__nsc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_02.do",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "id": 30109,
+      "name": "사회교류국",
+      "councilName": "S:KNOW",
+      "councilTerm": 59,
+      "category": "student_council",
+      "campus": "natural",
+      "councilType": "general_student_council",
+      "description": "동문 멘토링, 졸업 행사, 예비군 조식 사업을 운영합니다.",
+      "responsibilities": [
+        "동문 멘토링과 동문 소통 사업",
+        "학위복 대여, 졸업 앨범 업체 선정과 배부 등 졸업 사업",
+        "예비군 대상 조식 제공"
+      ],
+      "interestTags": [],
+      "tagEvidence": {},
+      "officialChannels": [
+        {
+          "platform": "website",
+          "url": "https://student.skku.edu/student/index.do",
+          "verificationStatus": "verified"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/skku_speak__nsc",
+          "verificationStatus": "listed_term_unverified"
+        }
+      ],
+      "sourceUrl": "https://www.skku.edu/skku/campus/activities/council_02.do",
+      "verifiedOn": "2026-12-09"
+    }
+  ]
+}

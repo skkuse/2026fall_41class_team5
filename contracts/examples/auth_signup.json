@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/v1/auth/signup",
+    "body": {
+      "email": "example@skku.edu",
+      "code": "123456",
+      "password": "Demo!2027ab"
+    }
+  },
+  "status": 201,
+  "response": {
+    "accessToken": "mock-UqAPVuIfk174fQgSwiSRXA",
+    "expiresAt": "2027-01-02T00:01:12+09:00",
+    "user": {
+      "userId": "new-71d2ede282",
+      "email": "example@skku.edu",
+      "role": "student",
+      "onboardingDone": false
+    },
+    "mock": true
+  }
+}

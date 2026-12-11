@@ -1,0 +1,29 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/v1/onboarding/complete",
+    "body": {
+      "department": "소프트웨어학과",
+      "admissionYear": 1999,
+      "residence": "dorm",
+      "interests": []
+    }
+  },
+  "status": 400,
+  "response": {
+    "error": {
+      "code": "VALIDATION_ERROR",
+      "message": "입력값을 확인해 주세요.",
+      "fields": [
+        {
+          "field": "admissionYear",
+          "message": "Input should be greater than or equal to 2000"
+        },
+        {
+          "field": "interests",
+          "message": "List should have at least 1 item after validation, not 0"
+        }
+      ]
+    }
+  }
+}

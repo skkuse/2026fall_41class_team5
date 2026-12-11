@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/v1/auth/signup",
+    "body": {
+      "email": "example@skku.edu",
+      "code": "000000",
+      "password": "Demo!2027ab"
+    }
+  },
+  "status": 400,
+  "response": {
+    "error": {
+      "code": "CODE_MISMATCH",
+      "message": "인증 코드가 일치하지 않아요.",
+      "remainingAttempts": 4
+    }
+  }
+}

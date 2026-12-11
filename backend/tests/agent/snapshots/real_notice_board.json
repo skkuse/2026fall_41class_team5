@@ -1,0 +1,127 @@
+{
+ "수강신청 언제야?": {
+  "status": "answered",
+  "sources": [
+   "https://notice.example.test/1",
+   "https://notice.example.test/2"
+  ],
+  "deadline": "2027-02-13"
+ },
+ "수강 정정 기간": {
+  "status": "answered",
+  "sources": [
+   "https://notice.example.test/2"
+  ],
+  "deadline": "2027-03-08"
+ },
+ "국가장학금 마감 언제야?": {
+  "status": "answered",
+  "sources": [
+   "https://notice.example.test/4",
+   "https://notice.example.test/3"
+  ],
+  "deadline": "2026-12-24"
+ },
+ "국가장학금 신청 방법": {
+  "status": "answered",
+  "sources": [
+   "https://notice.example.test/4",
+   "https://notice.example.test/3"
+  ],
+  "deadline": "2026-12-24"
+ },
+ "성적장학금": {
+  "status": "answered",
+  "sources": [
+   "https://notice.example.test/5"
+  ],
+  "deadline": null
+ },
+ "기숙사 신청": {
+  "status": "answered",
+  "sources": [
+   "https://notice.example.test/6"
+  ],
+  "deadline": "2027-01-12"
+ },
+ "휴학 신청 방법": {
+  "status": "answered",
+  "sources": [
+   "https://notice.example.test/7"
+  ],
+  "deadline": "2027-02-20"
+ },
+ "복학 언제까지 신청해?": {
+  "status": "answered",
+  "sources": [
+   "https://notice.example.test/7"
+  ],
+  "deadline": "2027-02-20"
+ },
+ "계절학기 수강신청": {
+  "status": "answered",
+  "sources": [
+   "https://notice.example.test/8"
+  ],
+  "deadline": "2026-11-27"
+ },
+ "등록금 납부 기간": {
+  "status": "answered",
+  "sources": [
+   "https://notice.example.test/9"
+  ],
+  "deadline": "2027-02-25"
+ },
+ "교환학생 지원": {
+  "status": "answered",
+  "sources": [
+   "https://notice.example.test/10"
+  ],
+  "deadline": "2026-10-20"
+ },
+ "졸업식 언제야?": {
+  "status": "answered",
+  "sources": [
+   "https://notice.example.test/11"
+  ],
+  "deadline": null
+ },
+ "학부연구생": {
+  "status": "answered",
+  "sources": [
+   "https://notice.example.test/12"
+  ],
+  "deadline": "2026-12-13"
+ },
+ "도서관 운영 시간": {
+  "status": "answered",
+  "sources": [
+   "https://notice.example.test/14"
+  ],
+  "deadline": null
+ },
+ "복수전공 신청 기간": {
+  "status": "answered",
+  "sources": [
+   "https://notice.example.test/15"
+  ],
+  "deadline": "2026-12-15"
+ },
+ "전과 신청": {
+  "status": "held",
+  "sources": [],
+  "deadline": null
+ },
+ "장학금 종류 알려줘": {
+  "status": "held",
+  "sources": [],
+  "deadline": null
+ },
+ "버디 프로그램 마감": {
+  "status": "answered",
+  "sources": [
+   "https://notice.example.test/13"
+  ],
+  "deadline": "2026-12-18"
+ }
+}

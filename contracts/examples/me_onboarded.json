@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/users/me",
+    "body": null
+  },
+  "status": 200,
+  "response": {
+    "userId": "demo-user",
+    "role": "student",
+    "onboardingDone": true
+  }
+}

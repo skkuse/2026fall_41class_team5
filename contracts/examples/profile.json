@@ -1,0 +1,29 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/profile",
+    "body": null
+  },
+  "status": 200,
+  "response": {
+    "department": "소프트웨어학과",
+    "admissionYear": 2026,
+    "studentType": "freshman",
+    "age": null,
+    "gender": null,
+    "residence": null,
+    "commuteMinutes": null,
+    "hobbies": [],
+    "interests": [
+      "ai_data"
+    ],
+    "goals": [],
+    "goalText": null,
+    "clubDivisions": [],
+    "notifyOffsets": [
+      "D-3",
+      "D-1"
+    ],
+    "updatedAt": "2026-12-03T00:01:12+09:00"
+  }
+}

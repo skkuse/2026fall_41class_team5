@@ -1,0 +1,2546 @@
+{
+  "sources": [
+    {
+      "source_id": "src_11a2e76c44cc0baf",
+      "name": "학교 공지 - 학사",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice02.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": true,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_488ecdb233df7586",
+      "name": "학교 공지 - 장학",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": true,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_d45169d0c030aee6",
+      "name": "학교 공지 - 취업",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice04.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": true,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_85758c1b409665f2",
+      "name": "학교 공지 - 채용/모집",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": true,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_643b82877812e373",
+      "name": "학교 공지 - 행사/세미나",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice07.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": true,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_41d646f3d3afdab0",
+      "name": "학교 공지 - 일반",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice08.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": true,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_eb10aa9aee10e602",
+      "name": "학교 공지 - 입학",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice03.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_20d9c151a0396503",
+      "name": "학사일정",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "academic_calendar (신규 제안)",
+      "url": "https://www.skku.edu/skku/edu/bachelor/ca_de_schedule.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_95bcb014c2bacd08",
+      "name": "SKKU 캘린더",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "academic_calendar (신규 제안)",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/event.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_49068e10b12f720f",
+      "name": "학사제도 안내",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "guide_page",
+      "url": "https://www.skku.edu/skku/edu/bachelor/ca_de_schedule01.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_0ee3c868030fc78b",
+      "name": "장학제도",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "guide_page",
+      "url": "https://www.skku.edu/skku/campus/support/scholarship.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_4da03ddcfc936247",
+      "name": "기숙사",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "guide_page",
+      "url": "https://www.skku.edu/skku/campus/support/dormitory.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_7319ecd31715e969",
+      "name": "다기능학생증",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "guide_page",
+      "url": "https://www.skku.edu/skku/campus/support/welfare_07.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_73b831e370d5c241",
+      "name": "셔틀버스",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "guide_page",
+      "url": "https://www.skku.edu/skku/campus/support/welfare_12.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_552868f75712bc84",
+      "name": "식당 / 메뉴",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "guide_page",
+      "url": "https://www.skku.edu/skku/campus/support/welfare_11.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_7887e9a513b889ec",
+      "name": "학생상담(카운슬링센터)",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "guide_page",
+      "url": "https://www.skku.edu/skku/campus/support/welfare_counseling_center.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_d39be4690277b76f",
+      "name": "장애학생지원",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "guide_page",
+      "url": "https://www.skku.edu/skku/campus/support/welfare_05.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_1d34c2ba12ab933a",
+      "name": "인권센터",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "guide_page",
+      "url": "https://www.skku.edu/skku/campus/support/welfare_13.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_61cdb9472e9bde40",
+      "name": "취업 지원",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "guide_page",
+      "url": "https://www.skku.edu/skku/campus/support/employment.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_a2ae207680765070",
+      "name": "캠퍼스맵",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "guide_page",
+      "url": "https://www.skku.edu/skku/about/campusInfo/campusMap.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_7d382cff9a30838a",
+      "name": "전화번호 안내",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "guide_page",
+      "url": "https://www.skku.edu/skku/about/campusInfo/campus_telInfo.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_3fdebfb9316229bc",
+      "name": "학과/교과목 검색",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "course_info (신규 제안)",
+      "url": "https://www.skku.edu/skku/edu/bachelor/curriculum.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "semester",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_909d0b6a6a2a1897",
+      "name": "대학요람",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "course_info (신규 제안)",
+      "url": "https://www.skku.edu/skku/about/status/state_02_2021.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "semester",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_dfdc3ce2af94fde8",
+      "name": "교육과정",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "course_info (신규 제안)",
+      "url": "https://www.skku.edu/skku/about/status/state_02_2012.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "semester",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_176249bdecd48de9",
+      "name": "비교과 프로그램",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "activity",
+      "url": "https://www.skku.edu/skku/edu/challenge/challenge_04.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_cd813eecdc793a82",
+      "name": "학생활동",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "activity",
+      "url": "https://www.skku.edu/skku/research/industry/StudentChallenge.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_cfe14fb17026a237",
+      "name": "사회봉사",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "activity",
+      "url": "https://www.skku.edu/skku/campus/activities/voluntary.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_c6c8ab6d2a577597",
+      "name": "학생기구 / 단체",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "activity",
+      "url": "https://www.skku.edu/skku/campus/activities/massmedia.do",
+      "parser_type": "학교 공통 CMS 일반 페이지",
+      "crawl_interval": "daily",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://www.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "c0c4b73a3ca3cf6fc5b6392c7d80d6a7c5e2039b5bf8fad33989407e640138d6",
+        "robots_txt": "User-agent: *\n\nSitemap: http://www.skku.edu/sitemap_index.xml\n",
+        "note": "robots.txt: \"User-agent: *\" with no Disallow rules; sitemap listed. Terms page not separately fetched."
+      }
+    },
+    {
+      "source_id": "src_5fbf33944b2a0b8e",
+      "name": "학생성공센터",
+      "scope": "학교 전체",
+      "college": "'-",
+      "department": [],
+      "source_type": "activity",
+      "url": "https://success.skku.edu/",
+      "parser_type": "별도 사이트",
+      "crawl_interval": "daily",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://success.skku.edu/robots.txt",
+        "http_status": 0,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_6cd73b7e292a1979",
+      "name": "학부대학",
+      "scope": "단과대",
+      "college": "학부대학",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://hakbu.skku.edu/hakbu/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://hakbu.skku.edu/robots.txt",
+        "http_status": 0,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_98b8a830654075da",
+      "name": "유학대학",
+      "scope": "단과대",
+      "college": "유학대학",
+      "department": [
+        "유학.동양학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://scos.skku.edu/scos/community/under_notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://scos.skku.edu/robots.txt",
+        "http_status": 0,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_86e2242457213299",
+      "name": "문과대학",
+      "scope": "단과대",
+      "college": "문과대학",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://liberalarts.skku.edu/liberal/community/under_notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://liberalarts.skku.edu/robots.txt",
+        "http_status": 0,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_f652ed124c15befa",
+      "name": "국어국문학과",
+      "scope": "학과",
+      "college": "문과대학",
+      "department": [
+        "국어국문학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/korean/community/under_notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_01c283f9c8acdd92",
+      "name": "영어영문학과",
+      "scope": "학과",
+      "college": "문과대학",
+      "department": [
+        "영어영문학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/english/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_358c9f208b6cef4f",
+      "name": "프랑스어문학과",
+      "scope": "학과",
+      "college": "문과대학",
+      "department": [
+        "프랑스어문학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/french/community/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_48154ad7a1e3fc4e",
+      "name": "중어중문학과",
+      "scope": "학과",
+      "college": "문과대학",
+      "department": [
+        "중어중문학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/chinese/undergraduate_notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_43114ce5df60383a",
+      "name": "독어독문학과",
+      "scope": "학과",
+      "college": "문과대학",
+      "department": [
+        "독어독문학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/german/04_Community/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_50ccd7559c234774",
+      "name": "러시아어문학과",
+      "scope": "학과",
+      "college": "문과대학",
+      "department": [
+        "러시아어문학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://russian.skku.edu/russian/community/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://russian.skku.edu/robots.txt",
+        "http_status": 0,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_3d251206cdee893d",
+      "name": "한문학과",
+      "scope": "학과",
+      "college": "문과대학",
+      "department": [
+        "한문학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/klcc/community/under_notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_481effe6a511aca8",
+      "name": "사학과",
+      "scope": "학과",
+      "college": "문과대학",
+      "department": [
+        "사학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://history.skku.edu/history/community/under_notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://history.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_5c22a490275c75d0",
+      "name": "철학과",
+      "scope": "학과",
+      "college": "문과대학",
+      "department": [
+        "철학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/philosophy/community/under_notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_6d8317d0cbb76755",
+      "name": "문헌정보학과",
+      "scope": "학과",
+      "college": "문과대학",
+      "department": [
+        "문헌정보학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://lis.skku.edu/lis/community/under_notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://lis.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_75311f378aea67d5",
+      "name": "사회과학대학",
+      "scope": "단과대",
+      "college": "사회과학대학",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://sscience.skku.edu/sscience/community/under_notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://sscience.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_340949697a31969a",
+      "name": "행정학과",
+      "scope": "학과",
+      "college": "사회과학대학",
+      "department": [
+        "행정학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://gsg.skku.edu/gsg/board/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://gsg.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_b8eadb8584408163",
+      "name": "정치외교학과",
+      "scope": "학과",
+      "college": "사회과학대학",
+      "department": [
+        "정치외교학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/psd/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_cb699590e64d9002",
+      "name": "미디어커뮤니케이션학과",
+      "scope": "학과",
+      "college": "사회과학대학",
+      "department": [
+        "미디어커뮤니케이션학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://mediacomm.skku.edu/mediacomm/community/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://mediacomm.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_f43829035df93e0b",
+      "name": "사회학과",
+      "scope": "학과",
+      "college": "사회과학대학",
+      "department": [
+        "사회학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://soc.skku.edu/soc/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://soc.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_fa92bbf9652c68b3",
+      "name": "사회복지학과",
+      "scope": "학과",
+      "college": "사회과학대학",
+      "department": [
+        "사회복지학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/welfare/community/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_260623cb5f9d6beb",
+      "name": "심리학과",
+      "scope": "학과",
+      "college": "사회과학대학",
+      "department": [
+        "심리학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://psych.skku.edu/psy/notice_undergraduate.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://psych.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_5316da32c994f7d5",
+      "name": "소비자학과",
+      "scope": "학과",
+      "college": "사회과학대학",
+      "department": [
+        "소비자학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://cf.skku.edu/skkucf/community/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://cf.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_78530cb7687f82cb",
+      "name": "아동·청소년학과",
+      "scope": "학과",
+      "college": "사회과학대학",
+      "department": [
+        "아동·청소년학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/child/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_dd813010e17e0152",
+      "name": "글로벌리더학부",
+      "scope": "학과",
+      "college": "사회과학대학",
+      "department": [
+        "글로벌리더학부"
+      ],
+      "source_type": "notice_board",
+      "url": "https://gld.skku.edu/gld/community/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://gld.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_12fea15d7deac117",
+      "name": "휴먼사이언스ㆍ사회융합전공",
+      "scope": "학과",
+      "college": "사회과학대학",
+      "department": [
+        "휴먼사이언스ㆍ사회융합전공"
+      ],
+      "source_type": "notice_board",
+      "url": "https://hsc.skku.edu/hsc/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://hsc.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_6c581c0d343165ee",
+      "name": "경제대학",
+      "scope": "단과대",
+      "college": "경제대학",
+      "department": [
+        "경제학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://ecostat.skku.edu/ecostat/notice_under.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://ecostat.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_3c2af8eab31793cd",
+      "name": "통계학과",
+      "scope": "학과",
+      "college": "경제대학",
+      "department": [
+        "통계학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://stat.skku.edu/stat/community/under_notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://stat.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_d2eb4cedf8e07a8b",
+      "name": "글로벌경제학과",
+      "scope": "학과",
+      "college": "경제대학",
+      "department": [
+        "글로벌경제학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://globalecon.skku.edu/gecon/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://globalecon.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_382110114de549e3",
+      "name": "경영대학",
+      "scope": "단과대",
+      "college": "경영대학",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://biz.skku.edu/bizskk/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://biz.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_470279549c86a7d3",
+      "name": "경영학과",
+      "scope": "학과",
+      "college": "경영대학",
+      "department": [
+        "경영학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/bus/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_0d54b1f8ed480b29",
+      "name": "글로벌경영학과",
+      "scope": "학과",
+      "college": "경영대학",
+      "department": [
+        "글로벌경영학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://globalbiz.skku.edu/gba/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://globalbiz.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_e4d43559a1c8b96d",
+      "name": "사범대학",
+      "scope": "단과대",
+      "college": "사범대학",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://coe.skku.edu/coe/community/under_notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://coe.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_17f04f31f917d117",
+      "name": "교육학과",
+      "scope": "학과",
+      "college": "사범대학",
+      "department": [
+        "교육학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/skku-edu/community/under_notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_07df398ebf90084a",
+      "name": "한문교육과",
+      "scope": "학과",
+      "college": "사범대학",
+      "department": [
+        "한문교육과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/klccedu/community/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_0b3a5866446d79a7",
+      "name": "수학교육과",
+      "scope": "학과",
+      "college": "사범대학",
+      "department": [
+        "수학교육과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/mathedu/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_15cf7c9ab4677d95",
+      "name": "컴퓨터교육과",
+      "scope": "학과",
+      "college": "사범대학",
+      "department": [
+        "컴퓨터교육과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://comedu.skku.edu/comedu/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://comedu.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_ab77b855c7a765bc",
+      "name": "예술대학",
+      "scope": "단과대",
+      "college": "예술대학",
+      "department": [
+        "미술학과",
+        "영상학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://art.skku.edu/art/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://art.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_4fd70c5fedf26514",
+      "name": "디자인학과",
+      "scope": "학과",
+      "college": "예술대학",
+      "department": [
+        "디자인학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://design.skku.edu/design/notice_dept.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://design.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_3e9b4c212209e28d",
+      "name": "무용학과",
+      "scope": "학과",
+      "college": "예술대학",
+      "department": [
+        "무용학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://dance.skku.edu/dance/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://dance.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_97dbbf7f2770932b",
+      "name": "연기예술학과",
+      "scope": "학과",
+      "college": "예술대학",
+      "department": [
+        "연기예술학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://acting.skku.edu/acting/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://acting.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_30b79b79e52fff0a",
+      "name": "의상학과",
+      "scope": "학과",
+      "college": "예술대학",
+      "department": [
+        "의상학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://fashion.skku.edu/fashion/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://fashion.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_0d5b7e62dac22ba6",
+      "name": "자연과학대학",
+      "scope": "단과대",
+      "college": "자연과학대학",
+      "department": [
+        "생명과학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://cscience.skku.edu/cscience/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://cscience.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_a7c6aa97834497db",
+      "name": "수학과",
+      "scope": "학과",
+      "college": "자연과학대학",
+      "department": [
+        "수학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://math.skku.edu/math/community/under_notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://math.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_1e0f5464cf786923",
+      "name": "물리학과",
+      "scope": "학과",
+      "college": "자연과학대학",
+      "department": [
+        "물리학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://physics.skku.edu/physics/notice/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://physics.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_1941e99b92acdeb5",
+      "name": "화학과",
+      "scope": "학과",
+      "college": "자연과학대학",
+      "department": [
+        "화학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://chem.skku.edu/chem/News/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://chem.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_5e32f3b458fff41c",
+      "name": "정보통신대학",
+      "scope": "단과대",
+      "college": "정보통신대학",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://ice.skku.edu/ice/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://ice.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_ffa59f82d30b6d52",
+      "name": "전자전기공학부",
+      "scope": "학과",
+      "college": "정보통신대학",
+      "department": [
+        "전자전기공학부"
+      ],
+      "source_type": "notice_board",
+      "url": "https://eee.skku.edu/eee/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://eee.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_a970584d729c0788",
+      "name": "반도체시스템공학과",
+      "scope": "학과",
+      "college": "정보통신대학",
+      "department": [
+        "반도체시스템공학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://semi.skku.edu/semi/community/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://semi.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_6730b2b5995c2fb7",
+      "name": "소재부품융합공학과",
+      "scope": "학과",
+      "college": "정보통신대학",
+      "department": [
+        "소재부품융합공학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/mcce/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_c6ef328529ccc97b",
+      "name": "반도체융합공학과",
+      "scope": "학과",
+      "college": "정보통신대학",
+      "department": [
+        "반도체융합공학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://sce.skku.edu/sce/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://sce.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_d03b03a1985d6c5b",
+      "name": "소프트웨어융합대학",
+      "scope": "단과대",
+      "college": "소프트웨어융합대학",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://sw.skku.edu/sw/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://sw.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_9d38d16b0dced7c4",
+      "name": "소프트웨어학과",
+      "scope": "학과",
+      "college": "소프트웨어융합대학",
+      "department": [
+        "소프트웨어학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://cse.skku.edu/cse/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": true,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://cse.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_e2d278f017b27b94",
+      "name": "글로벌융합학부",
+      "scope": "학과",
+      "college": "소프트웨어융합대학",
+      "department": [
+        "글로벌융합학부",
+        "데이터사이언스융합전공",
+        "컴처앤테크놀로지융합전공",
+        "자기설계융합전공"
+      ],
+      "source_type": "notice_board",
+      "url": "https://sco.skku.edu/sco/community/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://sco.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_8a6a208a9f0b19f3",
+      "name": "인공지능융합전공",
+      "scope": "학과",
+      "college": "소프트웨어융합대학",
+      "department": [
+        "인공지능융합전공"
+      ],
+      "source_type": "notice_board",
+      "url": "https://sco.skku.edu/sco/community/major_info.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://sco.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_933aac5c54a2ab15",
+      "name": "지능형소프트웨어학과",
+      "scope": "학과",
+      "college": "소프트웨어융합대학",
+      "department": [
+        "지능형소프트웨어학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://intelligentsw.skku.edu/intelligentsw/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://intelligentsw.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_5975c7c8a4f95637",
+      "name": "인공지능학과",
+      "scope": "학과",
+      "college": "소프트웨어융합대학",
+      "department": [
+        "인공지능학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://ai.skku.edu/ai/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://ai.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_53f2dc27eabbe0d3",
+      "name": "공과대학",
+      "scope": "단과대",
+      "college": "공과대학",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://enc.skku.edu/enc/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "allowed",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://enc.skku.edu/robots.txt",
+        "http_status": 200,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": "3c29240d8cce6429916f13e328e34b17b8bdf2e1a6ea6d2d59d5ebbbcec19bdd",
+        "robots_txt": "User-agent: *\r\nSitemap: https://skb.skku.edu/sitemap_index.xml\r\n",
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_417a7b0b9c66b1b0",
+      "name": "화학공학부",
+      "scope": "학과",
+      "college": "공과대학",
+      "department": [
+        "화학공학부"
+      ],
+      "source_type": "notice_board",
+      "url": "https://cheme.skku.edu/notice-undergraduate/",
+      "parser_type": "워드프레스",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T14:57:02Z",
+        "robots_url": "https://cheme.skku.edu/robots.txt",
+        "http_status": 403,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": ""
+      }
+    },
+    {
+      "source_id": "src_1fd3fcdde6378464",
+      "name": "신소재공학부",
+      "scope": "학과",
+      "college": "공과대학",
+      "department": [
+        "신소재공학부"
+      ],
+      "source_type": "notice_board",
+      "url": "https://amse.skku.edu/AMSE/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    },
+    {
+      "source_id": "src_91261dee3917bd03",
+      "name": "기계공학부",
+      "scope": "학과",
+      "college": "공과대학",
+      "department": [
+        "기계공학부"
+      ],
+      "source_type": "notice_board",
+      "url": "https://mech.skku.edu/me/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    },
+    {
+      "source_id": "src_9bcce96c8519cd28",
+      "name": "건설환경공학부",
+      "scope": "학과",
+      "college": "공과대학",
+      "department": [
+        "건설환경공학부"
+      ],
+      "source_type": "notice_board",
+      "url": "https://cal.skku.edu/index.php?hCode=BOARD&bo_idx=17",
+      "parser_type": "PHP 게시판 (건설환경 전용)",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    },
+    {
+      "source_id": "src_97ad65e787c70b25",
+      "name": "시스템경영공학과",
+      "scope": "학과",
+      "college": "공과대학",
+      "department": [
+        "시스템경영공학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://sme.skku.edu/iesys/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    },
+    {
+      "source_id": "src_009dd36b040e83c0",
+      "name": "건축학과(건축학계열)",
+      "scope": "학과",
+      "college": "공과대학",
+      "department": [
+        "건축학과(건축학계열)"
+      ],
+      "source_type": "notice_board",
+      "url": "https://arch.skku.edu/arch/NEWS/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    },
+    {
+      "source_id": "src_1ac1fd8c216c08bc",
+      "name": "나노공학과",
+      "scope": "학과",
+      "college": "공과대학",
+      "department": [
+        "나노공학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://nano.skku.edu/bbs/board.php?tbl=bbs42",
+      "parser_type": "PHP 게시판 (나노 전용)",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    },
+    {
+      "source_id": "src_6f36a663cf2fd3a9",
+      "name": "양자정보공학과",
+      "scope": "학과",
+      "college": "공과대학",
+      "department": [
+        "양자정보공학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://qie.skku.edu/qie/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    },
+    {
+      "source_id": "src_98c04eed730e48a0",
+      "name": "약학대학",
+      "scope": "단과대",
+      "college": "약학대학",
+      "department": [
+        "약학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://pharm.skku.edu/bbs/board.php?bo_table=notice",
+      "parser_type": "그누보드 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    },
+    {
+      "source_id": "src_2ccfcf44337ae16f",
+      "name": "바이오신약·규제과학과",
+      "scope": "학과",
+      "college": "약학대학",
+      "department": [
+        "바이오신약·규제과학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://biopharm.skku.edu/bbs/board.php?bo_table=notice",
+      "parser_type": "그누보드 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    },
+    {
+      "source_id": "src_af7350129d03e8c0",
+      "name": "생명공학대학",
+      "scope": "단과대",
+      "college": "생명공학대학",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://biotech.skku.edu/biotech/notice_under.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    },
+    {
+      "source_id": "src_29299452883824cf",
+      "name": "식품생명공학과",
+      "scope": "학과",
+      "college": "생명공학대학",
+      "department": [
+        "식품생명공학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/foodlife/community/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_abfb65032484dc43",
+      "name": "바이오메카트로닉스학과",
+      "scope": "학과",
+      "college": "생명공학대학",
+      "department": [
+        "바이오메카트로닉스학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/biomecha/community/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_c41abf76e173d9f9",
+      "name": "융합생명공학과",
+      "scope": "학과",
+      "college": "생명공학대학",
+      "department": [
+        "융합생명공학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://skb.skku.edu/gene/community/under_notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unknown",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null,
+      "robots_evidence": {
+        "checked_at": "2026-12-02T23:08+09:00",
+        "robots_url": "https://skb.skku.edu/robots.txt",
+        "http_status": null,
+        "user_agent": "CampusPilotStudentProject/0.1",
+        "sha256": null,
+        "robots_txt": null,
+        "note": "single GET timed out after 15s; not retried; treated as unknown"
+      }
+    },
+    {
+      "source_id": "src_e8b0b3227eac82c6",
+      "name": "스포츠과학대학",
+      "scope": "단과대",
+      "college": "스포츠과학대학",
+      "department": [
+        "스포츠과학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://sport.skku.edu/sports/community/under_notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    },
+    {
+      "source_id": "src_b494ac2510d99ec4",
+      "name": "의과대학",
+      "scope": "단과대",
+      "college": "의과대학",
+      "department": [
+        "의학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://www.skkumed.ac.kr/community_notice.asp",
+      "parser_type": "ASP 게시판 (의대 전용)",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    },
+    {
+      "source_id": "src_b30314bfff85e120",
+      "name": "성균융합원",
+      "scope": "단과대",
+      "college": "성균융합원",
+      "department": [],
+      "source_type": "notice_board",
+      "url": "https://ics.skku.edu/ics/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    },
+    {
+      "source_id": "src_32de7d97d1dc53cc",
+      "name": "글로벌바이오메디컬공학과",
+      "scope": "학과",
+      "college": "성균융합원",
+      "department": [
+        "글로벌바이오메디컬공학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://gbme.skku.edu/gbme/community/under_notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    },
+    {
+      "source_id": "src_1ea96fa460d3ba18",
+      "name": "응용AI융합학부",
+      "scope": "학과",
+      "college": "성균융합원",
+      "department": [
+        "응용AI융합학부",
+        "AI융합운영전공",
+        "산업인공지능전공"
+      ],
+      "source_type": "notice_board",
+      "url": "https://aicon.skku.edu/aicon/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    },
+    {
+      "source_id": "src_a3a8bbd374c59713",
+      "name": "에너지학과",
+      "scope": "학과",
+      "college": "성균융합원",
+      "department": [
+        "에너지학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://energy.skku.edu/energy/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    },
+    {
+      "source_id": "src_92664b0f522a3fcc",
+      "name": "배터리학과",
+      "scope": "학과",
+      "college": "성균융합원",
+      "department": [
+        "배터리학과"
+      ],
+      "source_type": "notice_board",
+      "url": "https://ssbat.skku.edu/ssbat/notice.do",
+      "parser_type": "학교 공통 CMS 게시판",
+      "crawl_interval": "6h",
+      "robots_status": "unchecked",
+      "enabled": false,
+      "last_success": null,
+      "last_failure": null
+    }
+  ],
+  "quarantine": [],
+  "manifest": {
+    "source_file": {
+      "sha256": "bc262d69d203e52ee924e8c230c69d89ba5e3f453af0096439b3cab8bafecce0",
+      "size": 23238,
+      "encoding": "utf-8-sig"
+    },
+    "rows": 119,
+    "unique_urls": 106,
+    "quarantined": 0
+  }
+}

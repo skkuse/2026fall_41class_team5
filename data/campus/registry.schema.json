@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "buildings"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "buildings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "campus_id",
+          "building_id",
+          "official_number",
+          "official_name",
+          "category",
+          "map_anchor",
+          "plan_anchor",
+          "geometry",
+          "source",
+          "verification_status"
+        ],
+        "properties": {
+          "campus_id": {
+            "enum": [
+              "natural",
+              "humanities"
+            ]
+          },
+          "building_id": {
+            "type": "string"
+          },
+          "official_number": {
+            "type": "string"
+          },
+          "official_name": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "map_anchor": {
+            "$ref": "#/$defs/anchor"
+          },
+          "plan_anchor": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/anchor"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "object"
+          },
+          "source": {
+            "type": "string"
+          },
+          "verification_status": {
+            "enum": [
+              "VERIFIED",
+              "ESTIMATED",
+              "UNVERIFIED"
+            ]
+          },
+          "conflict": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "anchor": {
+      "type": "object",
+      "required": [
+        "x",
+        "y",
+        "anchor_source",
+        "verification_status"
+      ],
+      "properties": {
+        "x": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "y": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "anchor_source": {
+          "type": "string"
+        },
+        "verification_status": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

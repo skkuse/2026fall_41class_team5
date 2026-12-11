@@ -1,0 +1,12 @@
+cardId: 5
+category: 학사
+title: 학사일정 한눈에 보기
+status: ok
+updatedDaysAgo: 4
+changeSummary: 겨울학기 일정이 추가됐어요.
+body: |
+  개강, 수강신청, 성적 확인 등 주요 학사일정은 학사공지에서 확인해요 [1].
+sourceUrls:
+  - https://demo.skku.edu/notice/5510
+checklist:
+  - {itemId: 6, title: 학사일정 캘린더에 저장, dueInDays: 7}

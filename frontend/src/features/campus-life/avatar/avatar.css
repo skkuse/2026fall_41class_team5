@@ -1,0 +1,94 @@
+/* Original avatar art colours. Kept here so components carry no raw hex. */
+.av-backdrop {
+  fill: #f6f4ec;
+}
+.av-skin-peach {
+  fill: #ffdcc2;
+}
+.av-skin-sand {
+  fill: #f1c7a0;
+}
+.av-skin-tan {
+  fill: #cf9a6c;
+}
+.av-skin-deep {
+  fill: #8d5a3b;
+}
+.av-hair-black {
+  fill: #2b2a30;
+}
+.av-hair-brown {
+  fill: #6d4430;
+}
+.av-hair-auburn {
+  fill: #a14b3a;
+}
+.av-hair-blue {
+  fill: #3f6691;
+}
+.av-outfit-hoodie {
+  fill: #2f7a5f;
+}
+.av-outfit-cardigan {
+  fill: #e9b86c;
+}
+.av-outfit-jacket {
+  fill: #44546b;
+}
+.av-outfit-tee {
+  fill: #ce7164;
+}
+.av-shirt {
+  fill: #fdfbf5;
+}
+.av-leg {
+  fill: #3c4658;
+}
+.av-shoe {
+  fill: #fdfbf5;
+  stroke: #3c4658;
+  stroke-width: 1.5;
+}
+.av-bag {
+  fill: #8a6a52;
+}
+.av-tote {
+  fill: #a8c5a0;
+}
+.av-cap {
+  fill: #153e35;
+}
+.av-eye {
+  fill: #26222a;
+}
+.av-glint {
+  fill: #fff;
+}
+.av-blush {
+  fill: #ef8f86;
+  opacity: 0.5;
+}
+.av-mouth,
+.av-glasses,
+.av-detail,
+.av-strap {
+  fill: none;
+  stroke-linecap: round;
+}
+.av-mouth {
+  stroke: #8a4038;
+  stroke-width: 2;
+}
+.av-glasses {
+  stroke: #333039;
+  stroke-width: 2;
+}
+.av-detail {
+  stroke: #fdfbf5;
+  stroke-width: 2;
+  opacity: 0.85;
+}
+.av-strap {
+  stroke: #5d4636;
+  stroke-width: 4;
+}

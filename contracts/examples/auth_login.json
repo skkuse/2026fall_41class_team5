@@ -1,0 +1,22 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/v1/auth/login",
+    "body": {
+      "email": "admin@skku.edu",
+      "password": "123456"
+    }
+  },
+  "status": 200,
+  "response": {
+    "accessToken": "mock-vxmcP047rK2MhIS97bWAww",
+    "expiresAt": "2027-01-02T00:01:12+09:00",
+    "user": {
+      "userId": "demo-admin",
+      "email": "admin@skku.edu",
+      "role": "admin",
+      "onboardingDone": true
+    },
+    "mock": true
+  }
+}

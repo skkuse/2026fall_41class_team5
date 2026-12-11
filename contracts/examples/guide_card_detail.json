@@ -1,0 +1,22 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/guide/cards/1",
+    "body": null
+  },
+  "status": 200,
+  "response": {
+    "cardId": 1,
+    "category": "수강신청",
+    "title": "수강신청과 수강정정",
+    "updatedAt": "2026-12-01T09:00:00+09:00",
+    "status": "ok",
+    "body": "수강신청은 GLS에서 학년별 일정에 맞춰 진행해요 [1]. 책가방에 미리 담아 두면 편해요 [2].",
+    "sourceUrls": [
+      "https://demo.skku.edu/notice/5504",
+      "https://demo.skku.edu/guide/bookbag"
+    ],
+    "checkedAt": "2026-12-08T01:09:59+09:00",
+    "changeSummary": "수강신청 기간이 2월 22일로 바뀌었어요."
+  }
+}

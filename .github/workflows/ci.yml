@@ -1,0 +1,27 @@
+name: ci
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -r backend/requirements-dev.txt
+      - run: cd backend && ruff check . && ruff format --check .
+      - run: cd backend && python -m pytest -q
+      - run: python scripts/export_contracts.py --check
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: cd frontend && npm ci
+      - run: cd frontend && npm run format:check && npm run typecheck && npm test && npm run build
+      - name: generated types are current
+        run: cd frontend && npm run gen:types && git diff --exit-code src/lib/api-types.gen.ts

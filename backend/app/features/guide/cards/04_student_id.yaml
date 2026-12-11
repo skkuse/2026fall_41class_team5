@@ -1,0 +1,11 @@
+cardId: 4
+category: 생활
+title: 학생증 발급
+status: ok
+updatedDaysAgo: 10
+body: |
+  모바일 학생증은 앱에서, 실물 학생증은 학생지원팀에서 발급받아요 [1].
+sourceUrls:
+  - https://www.skku.edu/guide/student-id
+checklist:
+  - {itemId: 5, title: 학생증 발급, dueInDays: 5}

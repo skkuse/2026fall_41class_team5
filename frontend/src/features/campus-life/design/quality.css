@@ -1,0 +1,48 @@
+@media (max-width: 800px) {
+  .cl-mobile-menu,
+  .cl-topbar .cl-avatar-button {
+    min-width: 44px;
+    min-height: 44px;
+    display: grid;
+    place-items: center;
+  }
+
+  .cl-hero {
+    display: block;
+    min-height: 0;
+    padding-bottom: 10px;
+  }
+
+  .cl-hero-art {
+    width: 100%;
+    height: 116px;
+    min-height: 116px;
+    margin-top: 4px;
+    justify-content: center;
+  }
+
+  .cl-hero-art .campus-illustration {
+    width: 245px;
+  }
+
+  .cl-mascot {
+    right: 19%;
+    bottom: 3px;
+    transform: scale(0.72);
+    transform-origin: bottom right;
+  }
+
+  .cl-hero-actions button,
+  .cl-outline-button,
+  .cl-sync-banner > button,
+  .cl-primary-button,
+  .cl-file-button,
+  .cl-editor-tabs button,
+  .cl-segmented button,
+  .cl-panel-head button,
+  .cl-friend-row button,
+  .cl-building-card,
+  .cl-friend-list {
+    min-height: 44px;
+  }
+}

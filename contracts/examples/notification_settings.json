@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "PUT",
+    "path": "/api/v1/notifications/settings",
+    "body": {
+      "notifyOffsets": [
+        "D-3",
+        "D-1"
+      ]
+    }
+  },
+  "status": 200,
+  "response": {
+    "notifyOffsets": [
+      "D-3",
+      "D-1"
+    ]
+  }
+}

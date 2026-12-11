@@ -1,0 +1,35 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/admin/crawl-targets",
+    "body": null
+  },
+  "status": 200,
+  "response": {
+    "targets": [
+      {
+        "targetId": 1,
+        "name": "학사 공지 게시판",
+        "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
+        "type": "notice_board",
+        "interval": "6h",
+        "active": true,
+        "lastRunAt": "2026-12-01T06:00:00+09:00",
+        "lastStatus": "success",
+        "lastError": null
+      },
+      {
+        "targetId": 2,
+        "name": "학사 일정",
+        "url": "https://www.skku.edu/skku/edu/bachelor/calendar.do",
+        "type": "academic_calendar",
+        "interval": "24h",
+        "active": true,
+        "lastRunAt": "2026-12-01T06:00:00+09:00",
+        "lastStatus": "failed",
+        "lastError": "[MOCK] 연결 시간 초과"
+      }
+    ],
+    "mock": true
+  }
+}

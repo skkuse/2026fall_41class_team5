@@ -1,0 +1,1758 @@
+{
+ "schema_version": "0.2-beta",
+ "buildings": [
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-01",
+   "official_number": "01",
+   "official_name": "킹고광장",
+   "category": "생활/체육시설",
+   "map_anchor": {
+    "x": 0.547,
+    "y": 0.245,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-02",
+   "official_number": "02",
+   "official_name": "글로벌광장",
+   "category": "생활/체육시설",
+   "map_anchor": {
+    "x": 0.615,
+    "y": 0.242,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-06",
+   "official_number": "06",
+   "official_name": "대운동장",
+   "category": "생활/체육시설",
+   "map_anchor": {
+    "x": 0.181,
+    "y": 0.271,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED",
+   "conflict": "Kakao plan labels 대운동장 as 42"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-07",
+   "official_number": "07",
+   "official_name": "축구장",
+   "category": "생활/체육시설",
+   "map_anchor": {
+    "x": 0.243,
+    "y": 0.325,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED",
+   "conflict": "Kakao plan labels 축구장 as 44"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-08",
+   "official_number": "08",
+   "official_name": "테니스장",
+   "category": "생활/체육시설",
+   "map_anchor": {
+    "x": 0.291,
+    "y": 0.361,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-09",
+   "official_number": "09",
+   "official_name": "야구장",
+   "category": "생활/체육시설",
+   "map_anchor": {
+    "x": 0.428,
+    "y": 0.425,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-10",
+   "official_number": "10",
+   "official_name": "농구장",
+   "category": "생활/체육시설",
+   "map_anchor": {
+    "x": 0.148,
+    "y": 0.256,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-03",
+   "official_number": "03",
+   "official_name": "학생회관",
+   "category": "편의시설 등",
+   "map_anchor": {
+    "x": 0.485,
+    "y": 0.231,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.362,
+    "y": 0.503,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-04",
+   "official_number": "04",
+   "official_name": "복지회관",
+   "category": "편의시설 등",
+   "map_anchor": {
+    "x": 0.4,
+    "y": 0.257,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-05",
+   "official_number": "05",
+   "official_name": "수성관",
+   "category": "편의시설 등",
+   "map_anchor": {
+    "x": 0.42,
+    "y": 0.305,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.205,
+    "y": 0.693,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-11",
+   "official_number": "11",
+   "official_name": "유틸리티센터",
+   "category": "편의시설 등",
+   "map_anchor": {
+    "x": 0.713,
+    "y": 0.112,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-48",
+   "official_number": "48",
+   "official_name": "삼성학술정보관",
+   "category": "편의시설 등",
+   "map_anchor": {
+    "x": 0.56,
+    "y": 0.188,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.511,
+    "y": 0.528,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-49",
+   "official_number": "49",
+   "official_name": "운용재",
+   "category": "편의시설 등",
+   "map_anchor": {
+    "x": 0.304,
+    "y": 0.263,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.176,
+    "y": 0.397,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-70",
+   "official_number": "70",
+   "official_name": "대강당",
+   "category": "편의시설 등",
+   "map_anchor": {
+    "x": 0.502,
+    "y": 0.339,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.233,
+    "y": 0.874,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-72",
+   "official_number": "72",
+   "official_name": "체육관",
+   "category": "편의시설 등",
+   "map_anchor": {
+    "x": 0.315,
+    "y": 0.373,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.031,
+    "y": 0.873,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-89",
+   "official_number": "89",
+   "official_name": "학군단",
+   "category": "편의시설 등",
+   "map_anchor": {
+    "x": 0.286,
+    "y": 0.272,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-21",
+   "official_number": "21",
+   "official_name": "제1공학관",
+   "category": "공과/정보통신대학",
+   "map_anchor": {
+    "x": 0.645,
+    "y": 0.175,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-22",
+   "official_number": "22",
+   "official_name": "제1공학관",
+   "category": "공과/정보통신대학",
+   "map_anchor": {
+    "x": 0.659,
+    "y": 0.153,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.747,
+    "y": 0.56,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-23",
+   "official_number": "23",
+   "official_name": "제1공학관",
+   "category": "공과/정보통신대학",
+   "map_anchor": {
+    "x": 0.611,
+    "y": 0.15,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-24",
+   "official_number": "24",
+   "official_name": "공학실습동",
+   "category": "공과/정보통신대학",
+   "map_anchor": {
+    "x": 0.747,
+    "y": 0.153,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.841,
+    "y": 0.66,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-25",
+   "official_number": "25",
+   "official_name": "제2공학관",
+   "category": "공과/정보통신대학",
+   "map_anchor": {
+    "x": 0.559,
+    "y": 0.142,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-26",
+   "official_number": "26",
+   "official_name": "제2공학관",
+   "category": "공과/정보통신대학",
+   "map_anchor": {
+    "x": 0.582,
+    "y": 0.116,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.789,
+    "y": 0.24,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-27",
+   "official_number": "27",
+   "official_name": "제2공학관",
+   "category": "공과/정보통신대학",
+   "map_anchor": {
+    "x": 0.519,
+    "y": 0.122,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.727,
+    "y": 0.193,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-30",
+   "official_number": "30",
+   "official_name": "건축환경실험실",
+   "category": "공과/정보통신대학",
+   "map_anchor": {
+    "x": 0.685,
+    "y": 0.176,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-40",
+   "official_number": "40",
+   "official_name": "반도체관",
+   "category": "공과/정보통신대학",
+   "map_anchor": {
+    "x": 0.902,
+    "y": 0.186,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-99",
+   "official_number": "99",
+   "official_name": "모듈러",
+   "category": "공과/정보통신대학",
+   "map_anchor": {
+    "x": 0.703,
+    "y": 0.275,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-31",
+   "official_number": "31",
+   "official_name": "제1과학관",
+   "category": "자연과학대학 등",
+   "map_anchor": {
+    "x": 0.491,
+    "y": 0.181,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.531,
+    "y": 0.421,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-32",
+   "official_number": "32",
+   "official_name": "제2과학관",
+   "category": "자연과학대학 등",
+   "map_anchor": {
+    "x": 0.448,
+    "y": 0.178,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.5,
+    "y": 0.313,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-33",
+   "official_number": "33",
+   "official_name": "화학관",
+   "category": "자연과학대학 등",
+   "map_anchor": {
+    "x": 0.863,
+    "y": 0.212,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-51",
+   "official_number": "51",
+   "official_name": "기초학문관",
+   "category": "자연과학대학 등",
+   "map_anchor": {
+    "x": 0.401,
+    "y": 0.185,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.451,
+    "y": 0.212,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-53",
+   "official_number": "53",
+   "official_name": "약학관",
+   "category": "자연과학대학 등",
+   "map_anchor": {
+    "x": 0.809,
+    "y": 0.221,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.701,
+    "y": 0.973,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-61",
+   "official_number": "61",
+   "official_name": "생명공학관",
+   "category": "자연과학대학 등",
+   "map_anchor": {
+    "x": 0.333,
+    "y": 0.188,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.407,
+    "y": 0.115,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-62",
+   "official_number": "62",
+   "official_name": "생명공학관",
+   "category": "자연과학대학 등",
+   "map_anchor": {
+    "x": 0.377,
+    "y": 0.154,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-71",
+   "official_number": "71",
+   "official_name": "의학관",
+   "category": "자연과학대학 등",
+   "map_anchor": {
+    "x": 0.568,
+    "y": 0.29,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.33,
+    "y": 0.912,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-36",
+   "official_number": "36",
+   "official_name": "E센터",
+   "category": "연구시설",
+   "map_anchor": {
+    "x": 0.635,
+    "y": 0.097,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-37",
+   "official_number": "37",
+   "official_name": "CNS센터",
+   "category": "연구시설",
+   "map_anchor": {
+    "x": 0.679,
+    "y": 0.108,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-81",
+   "official_number": "81",
+   "official_name": "제1종합연구동",
+   "category": "연구시설",
+   "map_anchor": {
+    "x": 0.846,
+    "y": 0.156,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.88,
+    "y": 0.892,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-82",
+   "official_number": "82",
+   "official_name": "전자현미경동",
+   "category": "연구시설",
+   "map_anchor": {
+    "x": 0.807,
+    "y": 0.191,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-83",
+   "official_number": "83",
+   "official_name": "제2종합연구동",
+   "category": "연구시설",
+   "map_anchor": {
+    "x": 0.779,
+    "y": 0.121,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-84",
+   "official_number": "84",
+   "official_name": "제약기술관",
+   "category": "연구시설",
+   "map_anchor": {
+    "x": 0.833,
+    "y": 0.243,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-85",
+   "official_number": "85",
+   "official_name": "산학협력센터",
+   "category": "연구시설",
+   "map_anchor": {
+    "x": 0.461,
+    "y": 0.126,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.597,
+    "y": 0.092,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-86",
+   "official_number": "86",
+   "official_name": "N센터",
+   "category": "연구시설",
+   "map_anchor": {
+    "x": 0.747,
+    "y": 0.233,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.583,
+    "y": 0.938,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-91",
+   "official_number": "91",
+   "official_name": "인관",
+   "category": "기숙사",
+   "map_anchor": {
+    "x": 0.285,
+    "y": 0.147,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-92",
+   "official_number": "92",
+   "official_name": "의관",
+   "category": "기숙사",
+   "map_anchor": {
+    "x": 0.347,
+    "y": 0.116,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-93",
+   "official_number": "93",
+   "official_name": "예관",
+   "category": "기숙사",
+   "map_anchor": {
+    "x": 0.409,
+    "y": 0.108,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-95",
+   "official_number": "95",
+   "official_name": "지관",
+   "category": "기숙사",
+   "map_anchor": {
+    "x": 0.529,
+    "y": 0.053,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-96",
+   "official_number": "96",
+   "official_name": "게스트하우스",
+   "category": "기숙사",
+   "map_anchor": {
+    "x": 0.583,
+    "y": 0.076,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED",
+   "conflict": "Kakao plan labels 게스트하우스 as 37 (official 37 is CNS센터)"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-98",
+   "official_number": "98",
+   "official_name": "신관",
+   "category": "기숙사",
+   "map_anchor": {
+    "x": 0.221,
+    "y": 0.173,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-19",
+   "official_number": "19",
+   "official_name": "후문(서문)",
+   "category": "기타시설",
+   "map_anchor": {
+    "x": 0.11,
+    "y": 0.235,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-100",
+   "official_number": "100",
+   "official_name": "정문",
+   "category": "기타시설",
+   "map_anchor": {
+    "x": 0.76,
+    "y": 0.336,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-101",
+   "official_number": "101",
+   "official_name": "공자로",
+   "category": "기타시설",
+   "map_anchor": {
+    "x": 0.621,
+    "y": 0.207,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-103",
+   "official_number": "103",
+   "official_name": "북문",
+   "category": "기타시설",
+   "map_anchor": {
+    "x": 0.475,
+    "y": 0.108,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-104",
+   "official_number": "104",
+   "official_name": "북서문(쪽문)",
+   "category": "기타시설",
+   "map_anchor": {
+    "x": 0.298,
+    "y": 0.129,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-105",
+   "official_number": "105",
+   "official_name": "해오름길",
+   "category": "기타시설",
+   "map_anchor": {
+    "x": 0.316,
+    "y": 0.207,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "natural",
+   "building_id": "nsc-12",
+   "official_number": "12",
+   "official_name": "환경플랜트",
+   "category": "기타시설(건물)",
+   "map_anchor": {
+    "x": 0.804,
+    "y": 0.293,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-01",
+   "official_number": "01",
+   "official_name": "금잔디광장",
+   "category": "생활/체육시설",
+   "map_anchor": {
+    "x": 0.379,
+    "y": 0.456,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.488,
+    "y": 0.346,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "UNVERIFIED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED",
+   "conflict": "Kakao plan labels 금잔디광장 as 15"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-02",
+   "official_number": "02",
+   "official_name": "대운동장",
+   "category": "생활/체육시설",
+   "map_anchor": {
+    "x": 0.266,
+    "y": 0.487,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.309,
+    "y": 0.457,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "UNVERIFIED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED",
+   "conflict": "Kakao plan labels 대운동장 as 21"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-03",
+   "official_number": "03",
+   "official_name": "농구코트",
+   "category": "생활/체육시설",
+   "map_anchor": {
+    "x": 0.314,
+    "y": 0.484,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-04",
+   "official_number": "04",
+   "official_name": "노천극장",
+   "category": "생활/체육시설",
+   "map_anchor": {
+    "x": 0.38,
+    "y": 0.487,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-1",
+   "official_number": "1",
+   "official_name": "600주년기념관",
+   "category": "편의시설 등",
+   "map_anchor": {
+    "x": 0.555,
+    "y": 0.43,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-4",
+   "official_number": "4",
+   "official_name": "교수회관",
+   "category": "편의시설 등",
+   "map_anchor": {
+    "x": 0.383,
+    "y": 0.386,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.5,
+    "y": 0.196,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "UNVERIFIED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-7",
+   "official_number": "7",
+   "official_name": "중앙학술정보관",
+   "category": "편의시설 등",
+   "map_anchor": {
+    "x": 0.502,
+    "y": 0.392,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-8",
+   "official_number": "8",
+   "official_name": "학생회관",
+   "category": "편의시설 등",
+   "map_anchor": {
+    "x": 0.455,
+    "y": 0.491,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.509,
+    "y": 0.454,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "UNVERIFIED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-2",
+   "official_number": "2",
+   "official_name": "법학관",
+   "category": "범례 제목 없음",
+   "map_anchor": {
+    "x": 0.169,
+    "y": 0.474,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.146,
+    "y": 0.454,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "UNVERIFIED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-5",
+   "official_number": "5",
+   "official_name": "호암관",
+   "category": "범례 제목 없음",
+   "map_anchor": {
+    "x": 0.302,
+    "y": 0.423,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.353,
+    "y": 0.293,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "UNVERIFIED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-9",
+   "official_number": "9",
+   "official_name": "국제관",
+   "category": "범례 제목 없음",
+   "map_anchor": {
+    "x": 0.649,
+    "y": 0.474,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.773,
+    "y": 0.606,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "UNVERIFIED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-17",
+   "official_number": "17",
+   "official_name": "양현관",
+   "category": "범례 제목 없음",
+   "map_anchor": {
+    "x": 0.348,
+    "y": 0.323,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-31",
+   "official_number": "31",
+   "official_name": "퇴계인문관",
+   "category": "범례 제목 없음",
+   "map_anchor": {
+    "x": 0.236,
+    "y": 0.372,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.287,
+    "y": 0.044,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "UNVERIFIED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-32",
+   "official_number": "32",
+   "official_name": "다산경제관",
+   "category": "범례 제목 없음",
+   "map_anchor": {
+    "x": 0.303,
+    "y": 0.372,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.351,
+    "y": 0.133,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "UNVERIFIED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-33",
+   "official_number": "33",
+   "official_name": "경영관",
+   "category": "범례 제목 없음",
+   "map_anchor": {
+    "x": 0.354,
+    "y": 0.405,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.425,
+    "y": 0.185,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "UNVERIFIED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-61",
+   "official_number": "61",
+   "official_name": "수선관",
+   "category": "범례 제목 없음",
+   "map_anchor": {
+    "x": 0.201,
+    "y": 0.458,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.204,
+    "y": 0.365,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "UNVERIFIED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-62",
+   "official_number": "62",
+   "official_name": "수선관(별관)",
+   "category": "범례 제목 없음",
+   "map_anchor": {
+    "x": 0.211,
+    "y": 0.402,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-97",
+   "official_number": "97",
+   "official_name": "비천당",
+   "category": "성균관",
+   "map_anchor": {
+    "x": 0.628,
+    "y": 0.523,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.706,
+    "y": 0.666,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "UNVERIFIED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-98",
+   "official_number": "98",
+   "official_name": "명륜당",
+   "category": "성균관",
+   "map_anchor": {
+    "x": 0.695,
+    "y": 0.518,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.856,
+    "y": 0.774,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "UNVERIFIED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-99",
+   "official_number": "99",
+   "official_name": "대성전",
+   "category": "성균관",
+   "map_anchor": {
+    "x": 0.755,
+    "y": 0.545,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.88,
+    "y": 0.904,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "UNVERIFIED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-100",
+   "official_number": "100",
+   "official_name": "킹고하우스(K-하우스)",
+   "category": "기숙사",
+   "map_anchor": {
+    "x": 0.594,
+    "y": 0.409,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-101",
+   "official_number": "101",
+   "official_name": "인터내셔널하우스(I-하우스)",
+   "category": "기숙사",
+   "map_anchor": {
+    "x": 0.506,
+    "y": 0.551,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": {
+    "x": 0.675,
+    "y": 0.791,
+    "anchor_source": "kakao_plan_label_eyeballed",
+    "verification_status": "UNVERIFIED"
+   },
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED",
+   "conflict": "Kakao plan labels I-하우스 as 16"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-05",
+   "official_number": "05",
+   "official_name": "유림회관",
+   "category": "기타시설",
+   "map_anchor": {
+    "x": 0.812,
+    "y": 0.525,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-06",
+   "official_number": "06",
+   "official_name": "정문",
+   "category": "기타시설",
+   "map_anchor": {
+    "x": 0.867,
+    "y": 0.543,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-07",
+   "official_number": "07",
+   "official_name": "철문",
+   "category": "기타시설",
+   "map_anchor": {
+    "x": 0.612,
+    "y": 0.561,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-08",
+   "official_number": "08",
+   "official_name": "동문(쪽문)",
+   "category": "기타시설",
+   "map_anchor": {
+    "x": 0.453,
+    "y": 0.401,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-09",
+   "official_number": "09",
+   "official_name": "후문",
+   "category": "기타시설",
+   "map_anchor": {
+    "x": 0.109,
+    "y": 0.413,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  },
+  {
+   "campus_id": "humanities",
+   "building_id": "hssc-10",
+   "official_number": "10",
+   "official_name": "옥류정",
+   "category": "기타시설",
+   "map_anchor": {
+    "x": 0.106,
+    "y": 0.453,
+    "anchor_source": "official_3d_pin_eyeballed",
+    "verification_status": "ESTIMATED"
+   },
+   "plan_anchor": null,
+   "geometry": {
+    "kind": "unmodelled"
+   },
+   "source": "SKKU official campus 3D map legend",
+   "verification_status": "VERIFIED"
+  }
+ ]
+}

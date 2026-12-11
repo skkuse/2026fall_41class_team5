@@ -1,0 +1,67 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/v1/timetables/generate",
+    "body": {
+      "semester": "2027-1",
+      "conditions": {
+        "freeDays": [
+          "MON",
+          "TUE",
+          "WED",
+          "THU",
+          "FRI"
+        ]
+      }
+    }
+  },
+  "status": 200,
+  "response": {
+    "status": "infeasible",
+    "parsedConditions": {
+      "interests": [],
+      "freeDays": [
+        "MON",
+        "TUE",
+        "WED",
+        "THU",
+        "FRI"
+      ],
+      "minCredits": 9.0,
+      "maxCredits": 18.0,
+      "keepLunch": false,
+      "avoidSlots": [],
+      "maxExamRatio": null,
+      "maxWeeklyHours": null,
+      "notes": [
+        "자연어 요청이 비어 있어 선택한 조건만 반영했어요.",
+        "시연용 데이터로 만든 시간표예요. (source: synthetic)"
+      ]
+    },
+    "plans": [],
+    "failure": {
+      "conflicts": [
+        {
+          "conditions": [
+            "freeDays",
+            "minCredits"
+          ],
+          "detail": "모든 요일이 공강이면 최소 학점을 채울 수 없어요."
+        }
+      ],
+      "suggestions": [
+        {
+          "text": "공강 요일을 4일 이하로 줄여 보세요",
+          "change": {
+            "freeDays": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

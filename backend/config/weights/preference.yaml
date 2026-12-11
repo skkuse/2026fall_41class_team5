@@ -1,0 +1,42 @@
+# Preference-memory + activity-ranking weights. Tunable without code changes (NFR-MNT-03).
+# SRS/SDD fix NO numbers (they only say "raise on participate, lower on not_interested", "weights live in a config file").
+# Every number below therefore comes from the development plan (docs/audit/personalization.md, "Weights provenance")
+# or is a heuristic invented during development. Labels: spec | plan-derived | heuristic.
+provenance:
+  events: plan-derived            # plan p.16: open/pin +0.1/+0.3 (notice-based), participate +0.5, save +0.2, not_interested -0.5/-0.2
+  daily_decay: plan-derived       # plan p.16: x0.95 daily (applied lazily here instead of a 05:00 batch)
+  range: plan-derived             # plan p.16: -1..+1
+  ranking.club: plan-derived      # plan p.14: .40 division + .30 interest + .10 imminence + .10 campus + .10 trend
+  ranking.student_council: heuristic  # real departments: equal campus and interest weights
+  ranking.other: plan-derived     # plan p.14: .50 interest + .30 imminence + .20 trend
+  ranking.imminence: plan-derived # plan p.14: 0-14 days -> 1-D/14, always-open .3, >=15 days .1
+  ranking.campus_unknown: heuristic   # plan silent for users without a department campus
+  ranking.reasons: heuristic      # thresholds that decide which scored feature may be named in the reason text
+  block_threshold: heuristic      # plan: "blocked topic" exists but no numeric rule; -0.4 (two not_interested) is invented
+  initial_division: plan-derived  # plan p.14: first-chosen division starts at 0.6
+  onboarding: heuristic           # seeding tag weights from onboarding answers (0.4/0.2/0.3) is not in plan or spec
+range: [-1.0, 1.0]
+daily_decay: 0.95
+block_threshold: -0.4        # a tag at/below this blocks the topic in recommendations
+events:
+  open:           {division: 0.1,  tag: 0.1}   # activity detail view reuses the notice-view delta (+0.1)
+  pin:            {division: 0.3,  tag: 0.3}
+  participate:    {division: 0.5,  tag: 0.5}
+  save:           {division: 0.2,  tag: 0.2}
+  not_interested: {division: -0.5, tag: -0.2}
+initial_division: 0.6        # weight given to divisions chosen on first run
+onboarding:                  # initial tag weights seeded from onboarding answers (never lowers an existing weight)
+  interests: 0.4
+  hobbies: 0.2
+  goals: 0.3
+ranking:
+  club:  {division: 0.40, interest: 0.30, imminence: 0.10, campus: 0.10, trend: 0.10}
+  student_council: {campus: 0.50, interest: 0.50}
+  other: {interest: 0.50, imminence: 0.30, trend: 0.20}
+  imminence: {window_days: 14, far: 0.1, always_open: 0.3}
+  campus_unknown: 0.5        # user has no known campus: neutral, neither helps nor hurts
+  interest_neutral: 0.5      # no tag has a recorded weight: (0+1)/2
+  reasons:
+    interest_min_weight: 0.2  # a liked tag may be named in the reason only when its weight is at least this
+    deadline_max_days: 7      # "모집 마감 D-n" shown only within this many days
+    trend_min: 0.6            # "요즘 인기" only for trend at/above this

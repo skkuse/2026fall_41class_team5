@@ -1,0 +1,33 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/guide/cards",
+    "body": null
+  },
+  "status": 200,
+  "response": {
+    "cards": [
+      {
+        "cardId": 1,
+        "category": "수강신청",
+        "title": "수강신청과 수강정정",
+        "updatedAt": "2026-12-01T09:00:00+09:00",
+        "status": "ok"
+      },
+      {
+        "cardId": 2,
+        "category": "장학",
+        "title": "국가장학금 신청 방법",
+        "updatedAt": "2026-12-01T09:00:00+09:00",
+        "status": "ok"
+      },
+      {
+        "cardId": 3,
+        "category": "생활",
+        "title": "캠퍼스 공간 안내",
+        "updatedAt": "2026-12-01T09:00:00+09:00",
+        "status": "needs_check"
+      }
+    ]
+  }
+}

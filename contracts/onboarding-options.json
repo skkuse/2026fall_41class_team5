@@ -1,0 +1,113 @@
+{
+  "_doc": "Option ids for onboarding steps 3-4 (SRS Table 3.3). interests = topic codes shared with notices/activities/courses (dev plan topic dictionary).",
+  "hobbies": [
+    {
+      "id": "reading",
+      "label": "독서"
+    },
+    {
+      "id": "sports",
+      "label": "운동"
+    },
+    {
+      "id": "music",
+      "label": "음악"
+    },
+    {
+      "id": "movie",
+      "label": "영화·드라마"
+    },
+    {
+      "id": "game",
+      "label": "게임"
+    },
+    {
+      "id": "travel",
+      "label": "여행"
+    },
+    {
+      "id": "art",
+      "label": "미술·공예"
+    },
+    {
+      "id": "cooking",
+      "label": "요리"
+    }
+  ],
+  "interests": [
+    {
+      "id": "ai_data",
+      "label": "AI·데이터"
+    },
+    {
+      "id": "software",
+      "label": "소프트웨어"
+    },
+    {
+      "id": "scholarship",
+      "label": "장학"
+    },
+    {
+      "id": "exchange",
+      "label": "교환·어학"
+    },
+    {
+      "id": "career",
+      "label": "진로·취업"
+    },
+    {
+      "id": "startup",
+      "label": "창업"
+    },
+    {
+      "id": "research",
+      "label": "연구"
+    },
+    {
+      "id": "volunteer",
+      "label": "봉사"
+    },
+    {
+      "id": "arts_culture",
+      "label": "문화예술"
+    },
+    {
+      "id": "sports",
+      "label": "스포츠"
+    }
+  ],
+  "goals": [
+    {
+      "id": "good_grades",
+      "label": "학점 관리"
+    },
+    {
+      "id": "research_exp",
+      "label": "연구 경험"
+    },
+    {
+      "id": "internship",
+      "label": "인턴·현장실습"
+    },
+    {
+      "id": "exchange",
+      "label": "교환학생"
+    },
+    {
+      "id": "club",
+      "label": "동아리·학회"
+    },
+    {
+      "id": "contest",
+      "label": "공모전·대회"
+    },
+    {
+      "id": "friends",
+      "label": "친구 사귀기"
+    },
+    {
+      "id": "certificate",
+      "label": "자격증"
+    }
+  ]
+}

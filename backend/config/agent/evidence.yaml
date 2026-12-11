@@ -1,0 +1,28 @@
+# Provenance: P1 agent reliability policy, derived from SDD ch.6 evidence/citation rules.
+min_key_term_coverage: 0.75
+min_evidence_count: 1
+stale_days: 45
+# Action/time words shared by many notices. They rank results but never make a source relevant on their own.
+generic_terms: [신청, 기간, 일정, 언제부터, 언제, 몇일, 며칠, 몇, 들어, 받아, 알아, 학번, 이메일, 연락, 전화, 번호, deadline, when, how, apply, application, my, is, the, what, where, about, requirements, requirement, schedule, period, info, tell, me, please, for, of, to, do, 방법, 절차, 시간, 날짜, 기한, 정보, 내용, 대상, 자격, 운영, 어디서, 어디에서, 누가, 누구, 무엇, 뭐가, 필요, 가능, 되나요, 하려면, 해야]
+# A notice whose title has one of these words is about a narrower case; it ranks below the general notice
+# unless the question mentions the word (or a synonym of it).
+# Whole-word slang read as the official word in the question only (never widens what a source matches).
+aliases: {국장: 국가장학금}
+qualifiers: [정정, 계절학기, 결과, 대학원, 편입, 외국인, 재학생]
+synonyms:
+  scholarship: [국가장학금, 장학금, 국가 장학금, scholarship]
+  academic_system: [학사시스템, 학사 시스템, 학사정보]
+  academic_calendar: [학사일정, 학사 일정, 학사력]
+  activity: [동아리, 활동, 대외활동]
+  course: [강의, 수업, 과목, 교과목]
+  timetable: [시간표, 수강 과목]
+  dormitory: [기숙사, 생활관, dormitory, dorm]
+  graduation: [졸업, graduation]
+  exchange: [교환학생, exchange]
+  registration: [수강신청, course registration]
+  add_drop: [수강신청 변경, 수강 변경, 수강변경, 수강 정정, 수강정정, 정정, 드랍, 드롭]
+# FR-AGT-08 meaning-based recall from the reindexed knowledge base (only when keyword retrieval found nothing).
+# Keys are embedder families; a family that is not listed never answers from semantic recall.
+# offline-hash-v1 is deliberately absent: character n-gram hashes are not semantic (학생식당 ~ 교환학생).
+semantic_min_similarity:
+  openai: 0.40

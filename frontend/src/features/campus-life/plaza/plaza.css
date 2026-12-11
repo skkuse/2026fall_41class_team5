@@ -1,0 +1,318 @@
+/* Original plaza illustration colours (design tokens plus shading). */
+.pz-frame {
+  overflow: hidden;
+  border-radius: 1.5rem;
+  border: 1px solid #dfe6da;
+  background: linear-gradient(#e8f1ea, #f6f4ec);
+  margin: 0;
+}
+.pz-grass {
+  fill: #b9d3a8;
+}
+.pz-lawn {
+  fill: #a6c894;
+}
+.pz-island-edge {
+  fill: #8e9f78;
+}
+.pz-island-side {
+  fill: #77885f;
+}
+.pz-path {
+  fill: #ece3cc;
+}
+.pz-plaza {
+  fill: #e5d5b2;
+}
+.pz-plaza-inner {
+  fill: #f3e8cc;
+}
+.pz-cream-l {
+  fill: #f2e6cf;
+}
+.pz-cream-r {
+  fill: #d9c9ab;
+}
+.pz-cream-t {
+  fill: #fbf3e0;
+}
+.pz-tile-t {
+  fill: #5b6a72;
+}
+.pz-tile-l {
+  fill: #46545d;
+}
+.pz-tile-r {
+  fill: #37424a;
+}
+.pz-white-l {
+  fill: #fbfaf4;
+}
+.pz-white-r {
+  fill: #dcdfd6;
+}
+.pz-white-t {
+  fill: #fff;
+}
+.pz-teal-l {
+  fill: #6fb0ad;
+}
+.pz-teal-r {
+  fill: #4f8e8d;
+}
+.pz-teal-t {
+  fill: #8ac5c0;
+}
+.pz-brick-l {
+  fill: #c97c62;
+}
+.pz-brick-r {
+  fill: #a8604b;
+}
+.pz-brick-t {
+  fill: #dc9a80;
+}
+.pz-green-t {
+  fill: #2f6b58;
+}
+.pz-green-l {
+  fill: #1f5545;
+}
+.pz-green-r {
+  fill: #153e35;
+}
+.pz-rose-l {
+  fill: #f4d3bd;
+}
+.pz-rose-r {
+  fill: #dcb29a;
+}
+.pz-rose-t {
+  fill: #fbe6d6;
+}
+.pz-awning-a {
+  fill: #ce7164;
+}
+.pz-awning-b {
+  fill: #fdfbf5;
+}
+.pz-glass {
+  fill: #8fc3cf;
+  stroke: #fdfbf5;
+  stroke-width: 1;
+}
+.pz-glass-dim {
+  fill: #6f9fab;
+  stroke: #e8e4d8;
+  stroke-width: 1;
+}
+.pz-ridge {
+  stroke: #2b343a;
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+.pz-clock {
+  fill: #fdfbf5;
+  stroke: #153e35;
+  stroke-width: 3;
+}
+.pz-shadow {
+  fill: #1c3a2c;
+  opacity: 0.18;
+}
+.pz-halo {
+  fill: #e9b86c;
+  opacity: 0.85;
+}
+.pz-trunk {
+  fill: #8a6a52;
+}
+.pz-leaf {
+  fill: #5f9468;
+}
+.pz-leaf-light {
+  fill: #7fb07c;
+}
+.pz-stone {
+  fill: #cfc8b6;
+}
+.pz-water {
+  fill: #9fd3da;
+}
+.pz-spray {
+  fill: none;
+  stroke: #bfe6ea;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.pz-flower-a {
+  fill: #ef9a8f;
+}
+.pz-flower-b {
+  fill: #f3c96f;
+}
+.pz-bubble,
+.pz-bubble-tail {
+  fill: #fff;
+}
+.pz-bubble {
+  stroke: #a8c5a0;
+  stroke-width: 1.5;
+}
+.pz-bubble-text {
+  fill: #153e35;
+  font-size: 13px;
+  font-weight: 600;
+}
+.pz-chip {
+  fill: #153e35;
+}
+.pz-chip-text {
+  fill: #fff;
+  font-size: 12px;
+}
+
+/* Campus scenes */
+.pz-stone-tone-l {
+  fill: #e4e2da;
+}
+.pz-stone-tone-r {
+  fill: #c6c3b8;
+}
+.pz-stone-tone-t {
+  fill: #efede6;
+}
+.pz-slate-l {
+  fill: #aab4b6;
+}
+.pz-slate-r {
+  fill: #899497;
+}
+.pz-slate-t {
+  fill: #c4ccce;
+}
+.pz-glassy-l {
+  fill: #a9c9d3;
+}
+.pz-glassy-r {
+  fill: #80a7b6;
+}
+.pz-glassy-t {
+  fill: #e9eee9;
+}
+.pz-wood-l {
+  fill: #b98a68;
+}
+.pz-wood-r {
+  fill: #93694c;
+}
+.pz-wood-t {
+  fill: #a98a6a;
+}
+.pz-ground {
+  fill: #dcddd5;
+  stroke: #c9cbc0;
+  stroke-width: 3;
+}
+.pz-hill {
+  fill: #cdd9bd;
+}
+.pz-road {
+  fill: none;
+  stroke: #f6f3e9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.pz-trail {
+  fill: none;
+  stroke: #ece3cc;
+  stroke-width: 6;
+}
+.pz-sand {
+  fill: #d8c692;
+}
+.pz-pitch {
+  fill: #74aa8a;
+}
+.pz-court {
+  fill: #8fbfa6;
+}
+.pz-parking {
+  fill: #c6c8c3;
+}
+.pz-court-yard {
+  fill: #e8e2cf;
+}
+.pz-pitch-line {
+  fill: none;
+  stroke: #fdfbf5;
+  stroke-width: 2;
+}
+.pz-stair {
+  fill: none;
+  stroke: #b9b4a2;
+  stroke-width: 5;
+}
+.pz-band {
+  stroke: #fdfbf5;
+  stroke-width: 2;
+  opacity: 0.75;
+}
+.pz-skylight {
+  fill: #9cc6d4;
+}
+.pz-lib-wall {
+  fill: #8fbccb;
+}
+.pz-lib-fin {
+  fill: #f6f6f1;
+  stroke: #cdd2cb;
+  stroke-width: 1;
+}
+.pz-wave {
+  fill: none;
+  stroke: #fdfbf5;
+  stroke-width: 3;
+}
+.pz-vault {
+  fill: #8fb9d6;
+}
+.pz-vault-line {
+  fill: none;
+  stroke: #fdfbf5;
+  stroke-width: 2;
+}
+.pz-roof-tile .pz-roof-back {
+  fill: #66757c;
+}
+.pz-roof-tile .pz-roof-front {
+  fill: #46545d;
+}
+.pz-roof-tile .pz-roof-side {
+  fill: #37424a;
+}
+.pz-roof-brick .pz-roof-back {
+  fill: #c0705a;
+}
+.pz-roof-brick .pz-roof-front {
+  fill: #a65945;
+}
+.pz-roof-brick .pz-roof-side {
+  fill: #8c4838;
+}
+.pz-ginkgo {
+  fill: #dcbc55;
+}
+.pz-ginkgo-light {
+  fill: #eed584;
+}
+.pz-label {
+  fill: #fffefb;
+  stroke: #b9c2ae;
+  stroke-width: 1;
+}
+.pz-label-text {
+  fill: #274a3e;
+  font-size: 14px;
+  font-weight: 700;
+}

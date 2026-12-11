@@ -1,0 +1,14 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/briefings/today",
+    "body": null
+  },
+  "status": 409,
+  "response": {
+    "error": {
+      "code": "ONBOARDING_REQUIRED",
+      "message": "온보딩을 먼저 완료해 주세요."
+    }
+  }
+}

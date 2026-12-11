@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/health",
+    "body": null
+  },
+  "status": 200,
+  "response": {
+    "status": "ok",
+    "modes": {
+      "profile": "fake",
+      "briefing": "fake",
+      "guide": "fake",
+      "chat": "fake",
+      "activity": "fake",
+      "timetable": "fake",
+      "auth": "fake",
+      "notification": "fake",
+      "admin": "fake"
+    },
+    "authentication": "dev-header"
+  }
+}

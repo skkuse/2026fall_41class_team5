@@ -1,0 +1,12 @@
+event: status
+data: {"stage":"searching","detail":"학교 자료를 찾고 있어요"}
+
+event: status
+data: {"stage":"verifying","detail":"공식 출처를 확인하고 있어요"}
+
+event: delta
+data: {"text":"공식 출처에서 확인된 내용이 없어 답변을 보류해요. 담당 부서에 문의해 주세요."}
+
+event: done
+data: {"chatId":3,"status":"held","sources":[],"department":{"name":"학생지원팀","contact":"연락처 미확인 · 학교 홈페이지에서 담당 부서를 확인하세요"},"deadline":null,"deadlineNoticeId":null}
+

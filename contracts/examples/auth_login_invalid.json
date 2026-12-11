@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/v1/auth/login",
+    "body": {
+      "email": "student@skku.edu",
+      "password": "wrong"
+    }
+  },
+  "status": 401,
+  "response": {
+    "error": {
+      "code": "INVALID_CREDENTIALS",
+      "message": "이메일 또는 비밀번호가 일치하지 않아요."
+    }
+  }
+}

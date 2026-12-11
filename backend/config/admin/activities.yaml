@@ -1,0 +1,21 @@
+# MOCK seed (DG-2): admin-managed activities (FR-ADM-06). Separate from the P4 recommendation catalog.
+- activityId: 1
+  name: "[MOCK] 교내 해커톤"
+  category: external
+  description: 48시간 동안 팀으로 서비스를 만드는 가상 대회예요.
+  tags: [개발, 창업]
+  recruitStart: "2027-03-10"
+  recruitEnd: "2027-04-01"
+  applyUrl: https://example.com/hackathon
+- activityId: 2
+  name: "[MOCK] AI 연구 동아리"
+  category: club
+  division: science_tech
+  campus: natural
+  description: 머신러닝 스터디를 하는 가상 동아리예요.
+  tags: [AI]
+  meetingInfo: 목요일 18시
+  recruitStart: "2027-03-02"
+  recruitEnd: "2027-03-15"
+  applyUrl: https://example.com/ai-club
+  source: booklet

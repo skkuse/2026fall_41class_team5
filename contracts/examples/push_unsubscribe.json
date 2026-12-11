@@ -1,0 +1,11 @@
+{
+  "request": {
+    "method": "DELETE",
+    "path": "/api/v1/push/subscriptions",
+    "body": {
+      "endpoint": "https://push.example.test/abc"
+    }
+  },
+  "status": 204,
+  "response": null
+}

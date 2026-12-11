@@ -1,0 +1,39 @@
+{
+  "_assumption": "DATA-DERIVED, NOT OFFICIAL. Derived from the 2026-2 Everytime catalog (docs/data/PERIOD-TABLE-ANALYSIS.md): real lectures start 09:00/10:30/12:00/13:30/15:00/16:30 and last 75 min (counts 225/302/387/436/329/274); multi-block lectures 09:00-11:45, 12:00-14:45, 15:00-17:45 span two periods. The official SKKU period table is still unconfirmed (DG-8); replace this file when it is.",
+  "_irregularPolicy": "A catalog block maps to periods only when it starts exactly at a period start and ends exactly at a period end. Anything else (50-minute blocks, evening 18:00+, Saturday/Sunday, odd lengths) is IRREGULAR: the section is flagged 'irregular time' and excluded from the automatic solver; the UI shows how many sections were excluded.",
+  "lunchPeriods": [
+    3
+  ],
+  "periods": [
+    {
+      "period": 1,
+      "start": "09:00",
+      "end": "10:15"
+    },
+    {
+      "period": 2,
+      "start": "10:30",
+      "end": "11:45"
+    },
+    {
+      "period": 3,
+      "start": "12:00",
+      "end": "13:15"
+    },
+    {
+      "period": 4,
+      "start": "13:30",
+      "end": "14:45"
+    },
+    {
+      "period": 5,
+      "start": "15:00",
+      "end": "16:15"
+    },
+    {
+      "period": 6,
+      "start": "16:30",
+      "end": "17:45"
+    }
+  ]
+}

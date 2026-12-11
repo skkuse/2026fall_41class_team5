@@ -1,0 +1,11 @@
+cardId: 7
+category: 생활
+title: 기숙사 신청 안내
+status: needs_check
+updatedDaysAgo: 60
+body: |
+  기숙사 모집 일정과 입사 서류는 학기마다 달라요 [1].
+sourceUrls:
+  - https://demo.skku.edu/notice/5520
+checklist:
+  - {itemId: 7, title: 기숙사 모집 공고 확인, dueInDays: 14}

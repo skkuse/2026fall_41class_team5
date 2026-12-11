@@ -1,0 +1,510 @@
+{
+ "0": {
+  "수강신청 일정 알려줘": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/01_course_registration",
+    "https://demo.skku.edu/corpus/03_add_drop"
+   ],
+   "deadline": null
+  },
+  "국가장학금 신청 방법은?": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/02_scholarship"
+   ],
+   "deadline": "2026-12-05"
+  },
+  "졸업요건이 궁금해요": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/04_graduation"
+   ],
+   "deadline": null
+  },
+  "기숙사 신청 방법": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/06_dormitory"
+   ],
+   "deadline": "2026-12-20"
+  },
+  "이번 주에 뭐 해야 해?": {
+   "status": "answered",
+   "sources": [
+    "briefing:today"
+   ],
+   "deadline": null
+  },
+  "인공지능 수업 추천해줘": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "휴학 신청은 어떻게 해?": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "오늘 날씨 알려줘": {
+   "status": "out_of_scope",
+   "sources": [],
+   "deadline": null
+  },
+  "안녕": {
+   "status": "answered",
+   "sources": [],
+   "deadline": null
+  },
+  "고마워요": {
+   "status": "answered",
+   "sources": [],
+   "deadline": null
+  },
+  "장학금 마감 언제야?": {
+   "status": "answered",
+   "sources": [
+    "briefing:today"
+   ],
+   "deadline": null
+  },
+  "브리핑 보여줘": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "동아리 추천해줘": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "요리 동아리 추천": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "대외활동 있어?": {
+   "status": "answered",
+   "sources": [
+    "synthetic"
+   ],
+   "deadline": null
+  },
+  "SWE3002 시간표": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "월요일 강의": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "김교수 강의 어때?": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "소프트웨어공학개론 교수": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "쉬운 강의 추천": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "워크로드 가벼운 수업": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "셔틀버스 시간표": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "학생식당 운영 시간표": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "리셋 수강신청": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/01_course_registration",
+    "https://demo.skku.edu/corpus/03_add_drop"
+   ],
+   "deadline": null
+  },
+  "등록금 납부 기간": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/07_registration_fee"
+   ],
+   "deadline": null
+  },
+  "교환학생 지원": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/05_exchange"
+   ],
+   "deadline": null
+  },
+  "졸업하려면 학점 몇 점 필요해?": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/04_graduation"
+   ],
+   "deadline": null
+  },
+  "도서관 운영 시간": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "복수전공 신청": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "계절학기 수강신청 언제야?": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "국가장학금 신청 기간이 언제야?": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/02_scholarship"
+   ],
+   "deadline": "2026-12-05"
+  },
+  "마감 알림": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "오늘 뭐 해야 돼?": {
+   "status": "answered",
+   "sources": [
+    "briefing:today"
+   ],
+   "deadline": null
+  },
+  "할 일 알려줘": {
+   "status": "answered",
+   "sources": [
+    "briefing:today"
+   ],
+   "deadline": null
+  },
+  "인공지능 과목 마감": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "데이터 강의 추천": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "자료구조개론 교수님 누구야?": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "수강 과목 추천": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "기숙사 마감은 언제까지야?": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/06_dormitory"
+   ],
+   "deadline": "2026-12-20"
+  },
+  "수강신청 마감 언제까지?": {
+   "status": "answered",
+   "sources": [
+    "briefing:today"
+   ],
+   "deadline": null
+  }
+ },
+ "1": {
+  "수강신청 일정 알려줘": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/01_course_registration",
+    "https://demo.skku.edu/corpus/03_add_drop"
+   ],
+   "deadline": null
+  },
+  "국가장학금 신청 방법은?": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/02_scholarship"
+   ],
+   "deadline": "2026-12-05"
+  },
+  "졸업요건이 궁금해요": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/04_graduation"
+   ],
+   "deadline": null
+  },
+  "기숙사 신청 방법": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/06_dormitory"
+   ],
+   "deadline": "2026-12-20"
+  },
+  "이번 주에 뭐 해야 해?": {
+   "status": "answered",
+   "sources": [
+    "briefing:today"
+   ],
+   "deadline": null
+  },
+  "인공지능 수업 추천해줘": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "휴학 신청은 어떻게 해?": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "오늘 날씨 알려줘": {
+   "status": "out_of_scope",
+   "sources": [],
+   "deadline": null
+  },
+  "안녕": {
+   "status": "answered",
+   "sources": [],
+   "deadline": null
+  },
+  "고마워요": {
+   "status": "answered",
+   "sources": [],
+   "deadline": null
+  },
+  "장학금 마감 언제야?": {
+   "status": "answered",
+   "sources": [
+    "briefing:today"
+   ],
+   "deadline": null
+  },
+  "브리핑 보여줘": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "동아리 추천해줘": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "요리 동아리 추천": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "대외활동 있어?": {
+   "status": "answered",
+   "sources": [
+    "synthetic"
+   ],
+   "deadline": null
+  },
+  "SWE3002 시간표": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "월요일 강의": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "김교수 강의 어때?": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "소프트웨어공학개론 교수": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "쉬운 강의 추천": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "워크로드 가벼운 수업": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "셔틀버스 시간표": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "학생식당 운영 시간표": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "리셋 수강신청": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/01_course_registration",
+    "https://demo.skku.edu/corpus/03_add_drop"
+   ],
+   "deadline": null
+  },
+  "등록금 납부 기간": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/07_registration_fee"
+   ],
+   "deadline": null
+  },
+  "교환학생 지원": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/05_exchange"
+   ],
+   "deadline": null
+  },
+  "졸업하려면 학점 몇 점 필요해?": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/04_graduation"
+   ],
+   "deadline": null
+  },
+  "도서관 운영 시간": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "복수전공 신청": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "계절학기 수강신청 언제야?": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "국가장학금 신청 기간이 언제야?": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/02_scholarship"
+   ],
+   "deadline": "2026-12-05"
+  },
+  "마감 알림": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "오늘 뭐 해야 돼?": {
+   "status": "answered",
+   "sources": [
+    "briefing:today"
+   ],
+   "deadline": null
+  },
+  "할 일 알려줘": {
+   "status": "answered",
+   "sources": [
+    "briefing:today"
+   ],
+   "deadline": null
+  },
+  "인공지능 과목 마감": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "데이터 강의 추천": {
+   "status": "held",
+   "sources": [],
+   "deadline": null
+  },
+  "자료구조개론 교수님 누구야?": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "수강 과목 추천": {
+   "status": "answered",
+   "sources": [
+    "catalog:synthetic-demo"
+   ],
+   "deadline": null
+  },
+  "기숙사 마감은 언제까지야?": {
+   "status": "answered",
+   "sources": [
+    "https://demo.skku.edu/corpus/06_dormitory"
+   ],
+   "deadline": "2026-12-20"
+  },
+  "수강신청 마감 언제까지?": {
+   "status": "answered",
+   "sources": [
+    "briefing:today"
+   ],
+   "deadline": null
+  }
+ }
+}

@@ -1,0 +1,12 @@
+# Onboarding interest code -> keywords found in notice title/body (deterministic, case-insensitive).
+# Merged (union) with config/topics.yaml: ai_data = topics.ai + topics.data, software = topics.software.
+# ASCII keywords match whole words only ("ai" must not match "mail").
+ai_data: [알고리즘]
+scholarship: [장학, 등록금, 학자금]
+exchange: [교환, 어학, 해외, 글로벌, 연수]
+career: [취업, 진로, 인턴, 채용, 커리어, 현장실습]
+startup: [창업, 보육, 스타트업]
+research: [연구생, 연구원, 연구실, 연구]
+volunteer: [봉사]
+arts_culture: [문화, 예술, 공연, 전시]
+sports: [스포츠, 운동, 체육]

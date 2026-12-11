@@ -1,0 +1,6 @@
+event: status
+data: {"stage":"searching","detail":"학교 자료를 찾고 있어요"}
+
+event: error
+data: {"code":"LLM_UNAVAILABLE","message":"답변을 만들지 못했어요. 다시 시도해 주세요.","retryable":true}
+

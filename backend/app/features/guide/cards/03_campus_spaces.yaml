@@ -1,0 +1,11 @@
+cardId: 3
+category: 생활
+title: 캠퍼스 공간 안내
+status: needs_check
+updatedDaysAgo: 45
+body: |
+  도서관과 메이커스페이스 이용 방법을 안내해요 [1].
+  운영 시간은 학기 중과 방학 중이 달라 확인이 필요해요.
+sourceUrls:
+  - https://demo.skku.edu/notice/5505
+checklist: []

@@ -1,0 +1,6 @@
+# DEMO graduation-credit rule for the synthetic seed courses only (no real catalog loaded).
+# Real-catalog rules live in rules.yaml (department x admission year). Evaluated by code (CON-005).
+label: 데모 규칙 (실제 졸업요건 아님)
+synthetic:   # categories used by the synthetic seed courses
+  전공필수: 24
+  교양필수: 12

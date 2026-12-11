@@ -1,0 +1,373 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/v1/timetables/generate",
+    "body": {
+      "semester": "2027-1",
+      "request": "AI 수업 듣고 싶고, 금요일은 공강",
+      "residence": "commute"
+    }
+  },
+  "status": 200,
+  "response": {
+    "status": "ok",
+    "parsedConditions": {
+      "interests": [
+        "ai_data"
+      ],
+      "freeDays": [
+        "FRI"
+      ],
+      "minCredits": 9.0,
+      "maxCredits": 18.0,
+      "keepLunch": false,
+      "avoidSlots": [],
+      "maxExamRatio": null,
+      "maxWeeklyHours": null,
+      "notes": [
+        "시연용 데이터로 만든 시간표예요. (source: synthetic)"
+      ]
+    },
+    "plans": [
+      {
+        "timetableId": 7001,
+        "totalCredits": 12.0,
+        "reason": "12학점 · 금요일 공강 · 등교 4일",
+        "courses": [
+          {
+            "courseId": "DEMO-AI",
+            "courseCode": "SWE3011",
+            "section": "41",
+            "courseName": "인공지능개론",
+            "credits": 3.0,
+            "category": "전공선택",
+            "schedule": [
+              {
+                "day": "MON",
+                "startPeriod": 1,
+                "endPeriod": 1
+              },
+              {
+                "day": "WED",
+                "startPeriod": 1,
+                "endPeriod": 1
+              }
+            ],
+            "classroom": "제1공학관 21101",
+            "reason": "관심 주제 '인공지능'과 개요가 일치해요",
+            "reviewSummary": {
+              "summary": "과제는 많지만 배우는 것이 많다는 평이 다수예요.",
+              "pros": [
+                "설명이 체계적이에요",
+                "프로젝트 경험"
+              ],
+              "cons": [
+                "과제 분량이 많아요"
+              ],
+              "workload": "주 6~8시간",
+              "reviewCount": 12
+            }
+          },
+          {
+            "courseId": "DEMO-SE",
+            "courseCode": "SWE3002",
+            "section": "41",
+            "courseName": "소프트웨어공학개론",
+            "credits": 3.0,
+            "category": "전공필수",
+            "schedule": [
+              {
+                "day": "TUE",
+                "startPeriod": 2,
+                "endPeriod": 2
+              },
+              {
+                "day": "THU",
+                "startPeriod": 2,
+                "endPeriod": 2
+              }
+            ],
+            "classroom": "제1공학관 21101",
+            "reason": "이번 학기 권장 과목이에요",
+            "reviewSummary": null
+          },
+          {
+            "courseId": "DEMO-DS",
+            "courseCode": "SWE2015",
+            "section": "41",
+            "courseName": "자료구조개론",
+            "credits": 3.0,
+            "category": "전공필수",
+            "schedule": [
+              {
+                "day": "MON",
+                "startPeriod": 4,
+                "endPeriod": 4
+              },
+              {
+                "day": "WED",
+                "startPeriod": 4,
+                "endPeriod": 4
+              }
+            ],
+            "classroom": "제1공학관 21101",
+            "reason": "남은 필수 과목이에요",
+            "reviewSummary": null
+          },
+          {
+            "courseId": "DEMO-EN",
+            "courseCode": "GEC1002",
+            "section": "41",
+            "courseName": "대학영어",
+            "credits": 3.0,
+            "category": "교양필수",
+            "schedule": [
+              {
+                "day": "TUE",
+                "startPeriod": 5,
+                "endPeriod": 5
+              },
+              {
+                "day": "THU",
+                "startPeriod": 5,
+                "endPeriod": 5
+              }
+            ],
+            "classroom": "제1공학관 21101",
+            "reason": "부족한 교양 이수구분을 채워요",
+            "reviewSummary": null
+          }
+        ],
+        "graduationStatus": [
+          {
+            "category": "전공필수",
+            "required": 24.0,
+            "completed": 3.0,
+            "planned": 6.0
+          },
+          {
+            "category": "교양필수",
+            "required": 12.0,
+            "completed": 0.0,
+            "planned": 3.0
+          }
+        ]
+      },
+      {
+        "timetableId": 7002,
+        "totalCredits": 12.0,
+        "reason": "12학점 · 금요일 공강 · 점심시간 확보",
+        "courses": [
+          {
+            "courseId": "DEMO-AI",
+            "courseCode": "SWE3011",
+            "section": "41",
+            "courseName": "인공지능개론",
+            "credits": 3.0,
+            "category": "전공선택",
+            "schedule": [
+              {
+                "day": "MON",
+                "startPeriod": 1,
+                "endPeriod": 1
+              },
+              {
+                "day": "WED",
+                "startPeriod": 1,
+                "endPeriod": 1
+              }
+            ],
+            "classroom": "제1공학관 21101",
+            "reason": "관심 주제 '인공지능'과 개요가 일치해요",
+            "reviewSummary": {
+              "summary": "과제는 많지만 배우는 것이 많다는 평이 다수예요.",
+              "pros": [
+                "설명이 체계적이에요",
+                "프로젝트 경험"
+              ],
+              "cons": [
+                "과제 분량이 많아요"
+              ],
+              "workload": "주 6~8시간",
+              "reviewCount": 12
+            }
+          },
+          {
+            "courseId": "DEMO-SE",
+            "courseCode": "SWE3002",
+            "section": "41",
+            "courseName": "소프트웨어공학개론",
+            "credits": 3.0,
+            "category": "전공필수",
+            "schedule": [
+              {
+                "day": "TUE",
+                "startPeriod": 2,
+                "endPeriod": 2
+              },
+              {
+                "day": "THU",
+                "startPeriod": 2,
+                "endPeriod": 2
+              }
+            ],
+            "classroom": "제1공학관 21101",
+            "reason": "이번 학기 권장 과목이에요",
+            "reviewSummary": null
+          },
+          {
+            "courseId": "DEMO-DS",
+            "courseCode": "SWE2015",
+            "section": "41",
+            "courseName": "자료구조개론",
+            "credits": 3.0,
+            "category": "전공필수",
+            "schedule": [
+              {
+                "day": "MON",
+                "startPeriod": 4,
+                "endPeriod": 4
+              },
+              {
+                "day": "WED",
+                "startPeriod": 4,
+                "endPeriod": 4
+              }
+            ],
+            "classroom": "제1공학관 21101",
+            "reason": "남은 필수 과목이에요",
+            "reviewSummary": null
+          },
+          {
+            "courseId": "DEMO-WR",
+            "courseCode": "GEC1001",
+            "section": "41",
+            "courseName": "글쓰기",
+            "credits": 3.0,
+            "category": "교양필수",
+            "schedule": [
+              {
+                "day": "TUE",
+                "startPeriod": 1,
+                "endPeriod": 1
+              },
+              {
+                "day": "THU",
+                "startPeriod": 1,
+                "endPeriod": 1
+              }
+            ],
+            "classroom": "제1공학관 21101",
+            "reason": "부족한 교양 이수구분을 채워요",
+            "reviewSummary": null
+          }
+        ],
+        "graduationStatus": [
+          {
+            "category": "전공필수",
+            "required": 24.0,
+            "completed": 3.0,
+            "planned": 6.0
+          },
+          {
+            "category": "교양필수",
+            "required": 12.0,
+            "completed": 0.0,
+            "planned": 3.0
+          }
+        ]
+      },
+      {
+        "timetableId": 7003,
+        "totalCredits": 9.0,
+        "reason": "9학점 · 금요일 공강 · 부담 적은 구성",
+        "courses": [
+          {
+            "courseId": "DEMO-SE",
+            "courseCode": "SWE3002",
+            "section": "41",
+            "courseName": "소프트웨어공학개론",
+            "credits": 3.0,
+            "category": "전공필수",
+            "schedule": [
+              {
+                "day": "TUE",
+                "startPeriod": 2,
+                "endPeriod": 2
+              },
+              {
+                "day": "THU",
+                "startPeriod": 2,
+                "endPeriod": 2
+              }
+            ],
+            "classroom": "제1공학관 21101",
+            "reason": "이번 학기 권장 과목이에요",
+            "reviewSummary": null
+          },
+          {
+            "courseId": "DEMO-DS",
+            "courseCode": "SWE2015",
+            "section": "41",
+            "courseName": "자료구조개론",
+            "credits": 3.0,
+            "category": "전공필수",
+            "schedule": [
+              {
+                "day": "MON",
+                "startPeriod": 4,
+                "endPeriod": 4
+              },
+              {
+                "day": "WED",
+                "startPeriod": 4,
+                "endPeriod": 4
+              }
+            ],
+            "classroom": "제1공학관 21101",
+            "reason": "남은 필수 과목이에요",
+            "reviewSummary": null
+          },
+          {
+            "courseId": "DEMO-EN",
+            "courseCode": "GEC1002",
+            "section": "41",
+            "courseName": "대학영어",
+            "credits": 3.0,
+            "category": "교양필수",
+            "schedule": [
+              {
+                "day": "TUE",
+                "startPeriod": 5,
+                "endPeriod": 5
+              },
+              {
+                "day": "THU",
+                "startPeriod": 5,
+                "endPeriod": 5
+              }
+            ],
+            "classroom": "제1공학관 21101",
+            "reason": "부족한 교양 이수구분을 채워요",
+            "reviewSummary": null
+          }
+        ],
+        "graduationStatus": [
+          {
+            "category": "전공필수",
+            "required": 24.0,
+            "completed": 3.0,
+            "planned": 6.0
+          },
+          {
+            "category": "교양필수",
+            "required": 12.0,
+            "completed": 0.0,
+            "planned": 3.0
+          }
+        ]
+      }
+    ],
+    "failure": null
+  }
+}

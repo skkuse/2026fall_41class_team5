@@ -1,0 +1,2 @@
+# Optional: only for PostgreSQL migration/load/live tests. NOT part of the demo or CI install.
+psycopg[binary]==3.2.3

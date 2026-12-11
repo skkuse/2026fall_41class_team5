@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/v1/auth/email-codes",
+    "body": {
+      "email": "example@skku.edu",
+      "purpose": "signup"
+    }
+  },
+  "status": 201,
+  "response": {
+    "expiresAt": "2026-12-03T00:06:12+09:00",
+    "resendAvailableAt": "2026-12-03T00:02:12+09:00",
+    "mock": true,
+    "mockCode": "123456",
+    "notice": "MOCK: 메일은 발송되지 않아요. 데모용 인증 코드는 123456 이에요."
+  }
+}

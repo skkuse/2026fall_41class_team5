@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/v1/admin/activities",
+    "body": {
+      "name": "교내 해커톤",
+      "category": "external",
+      "description": "48시간 동안 …",
+      "tags": [
+        "개발",
+        "창업"
+      ],
+      "recruitStart": "2027-03-10",
+      "recruitEnd": "2027-04-01"
+    }
+  },
+  "status": 201,
+  "response": {
+    "activityId": 101
+  }
+}

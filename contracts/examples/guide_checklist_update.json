@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "PUT",
+    "path": "/api/v1/guide/checklist/7",
+    "body": {
+      "done": true,
+      "changedAt": "2026-12-02T10:00:00+09:00"
+    }
+  },
+  "status": 200,
+  "response": {
+    "itemId": 7,
+    "done": true,
+    "applied": true,
+    "updatedAt": "2026-12-02T10:00:00+09:00"
+  }
+}

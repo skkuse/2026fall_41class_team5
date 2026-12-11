@@ -1,0 +1,798 @@
+# FAKE demo activities (NFR-PER-03: >=50). Offsets are days from today. Tags = topic codes from contracts/onboarding-options.json
+# (broad tags such as `club` are avoided: two not_interested events on one tag block it).
+- id: 101
+  name: 연극 동아리 무대 위의 우리
+  category: club
+  division: performing_arts
+  campus: humanities
+  tags:
+  - arts_culture
+  start_offset: null
+  end_offset: null
+  trend: 0.0
+  description: '[FAKE] 연극 동아리 무대 위의 우리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 102
+  name: 힙합 댄스 동아리
+  category: club
+  division: performing_arts
+  campus: natural
+  tags:
+  - arts_culture
+  start_offset: -5
+  end_offset: 10
+  trend: 0.5
+  description: '[FAKE] 힙합 댄스 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: true
+- id: 103
+  name: 뮤지컬 동아리
+  category: club
+  division: performing_arts
+  campus: both
+  tags:
+  - arts_culture
+  start_offset: -5
+  end_offset: 17
+  trend: 0.0
+  description: '[FAKE] 뮤지컬 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 104
+  name: 밴드 보컬 동아리
+  category: club
+  division: performing_arts
+  campus: humanities
+  tags:
+  - arts_culture
+  start_offset: -5
+  end_offset: 24
+  trend: 0.5
+  description: '[FAKE] 밴드 보컬 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 105
+  name: 클래식 기타 동아리
+  category: club
+  division: instrumental
+  campus: natural
+  tags:
+  - arts_culture
+  - music
+  start_offset: -5
+  end_offset: 8
+  trend: 0.3
+  description: '[FAKE] 클래식 기타 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 106
+  name: 오케스트라
+  category: club
+  division: instrumental
+  campus: both
+  tags:
+  - arts_culture
+  - music
+  start_offset: -5
+  end_offset: 15
+  trend: 0.8
+  description: '[FAKE] 오케스트라입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 107
+  name: 재즈 앙상블
+  category: club
+  division: instrumental
+  campus: humanities
+  tags:
+  - arts_culture
+  - music
+  start_offset: -5
+  end_offset: 22
+  trend: 0.3
+  description: '[FAKE] 재즈 앙상블입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 108
+  name: 국악 동아리
+  category: club
+  division: instrumental
+  campus: natural
+  tags:
+  - arts_culture
+  - music
+  start_offset: null
+  end_offset: null
+  trend: 0.8
+  description: '[FAKE] 국악 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 109
+  name: 영화 제작 동아리
+  category: club
+  division: culture_creation
+  campus: both
+  tags:
+  - arts_culture
+  - art
+  start_offset: -5
+  end_offset: 13
+  trend: 0.6
+  description: '[FAKE] 영화 제작 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 110
+  name: 사진 동아리
+  category: club
+  division: culture_creation
+  campus: humanities
+  tags:
+  - arts_culture
+  - art
+  start_offset: -5
+  end_offset: 20
+  trend: 0.1
+  description: '[FAKE] 사진 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 111
+  name: 웹툰 창작 동아리
+  category: club
+  division: culture_creation
+  campus: natural
+  tags:
+  - arts_culture
+  - art
+  start_offset: null
+  end_offset: null
+  trend: 0.6
+  description: '[FAKE] 웹툰 창작 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 112
+  name: 시 낭송 동아리
+  category: club
+  division: culture_creation
+  campus: both
+  tags:
+  - arts_culture
+  - art
+  start_offset: -5
+  end_offset: 9
+  trend: 0.1
+  description: '[FAKE] 시 낭송 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 113
+  name: 보드게임 동아리
+  category: club
+  division: hobby
+  campus: humanities
+  tags:
+  - travel
+  - cooking
+  start_offset: -5
+  end_offset: 18
+  trend: 0.9
+  description: '[FAKE] 보드게임 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 114
+  name: 베이킹 동아리
+  category: club
+  division: hobby
+  campus: natural
+  tags:
+  - travel
+  - cooking
+  start_offset: null
+  end_offset: null
+  trend: 0.4
+  description: '[FAKE] 베이킹 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 115
+  name: 여행 동아리
+  category: club
+  division: hobby
+  campus: both
+  tags:
+  - travel
+  - cooking
+  start_offset: -5
+  end_offset: 7
+  trend: 0.9
+  description: '[FAKE] 여행 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 116
+  name: 캘리그라피 동아리
+  category: club
+  division: hobby
+  campus: humanities
+  tags:
+  - travel
+  - cooking
+  start_offset: -5
+  end_offset: 14
+  trend: 0.4
+  description: '[FAKE] 캘리그라피 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 117
+  name: 축구 동아리
+  category: club
+  division: sports
+  campus: natural
+  tags:
+  - sports
+  start_offset: null
+  end_offset: null
+  trend: 0.2
+  description: '[FAKE] 축구 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 118
+  name: 농구 동아리
+  category: club
+  division: sports
+  campus: both
+  tags:
+  - sports
+  start_offset: -5
+  end_offset: 5
+  trend: 0.7
+  description: '[FAKE] 농구 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 119
+  name: 클라이밍 동아리
+  category: club
+  division: sports
+  campus: humanities
+  tags:
+  - sports
+  start_offset: -5
+  end_offset: 12
+  trend: 0.2
+  description: '[FAKE] 클라이밍 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: true
+- id: 120
+  name: 배드민턴 동아리
+  category: club
+  division: sports
+  campus: natural
+  tags:
+  - sports
+  start_offset: -5
+  end_offset: 19
+  trend: 0.7
+  description: '[FAKE] 배드민턴 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 121
+  name: 성경 연구 동아리
+  category: club
+  division: religion
+  campus: both
+  tags:
+  - volunteer
+  start_offset: -5
+  end_offset: 3
+  trend: 0.5
+  description: '[FAKE] 성경 연구 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 122
+  name: 명상 동아리
+  category: club
+  division: religion
+  campus: humanities
+  tags:
+  - volunteer
+  start_offset: -5
+  end_offset: 10
+  trend: 0.0
+  description: '[FAKE] 명상 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 123
+  name: 토론 동아리
+  category: club
+  division: academic_social
+  campus: humanities
+  tags:
+  - research
+  - career
+  start_offset: -5
+  end_offset: 8
+  trend: 0.8
+  description: '[FAKE] 토론 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 124
+  name: 경제 스터디 동아리
+  category: club
+  division: academic_social
+  campus: natural
+  tags:
+  - research
+  - career
+  start_offset: -5
+  end_offset: 15
+  trend: 0.3
+  description: '[FAKE] 경제 스터디 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 125
+  name: 모의 UN 동아리
+  category: club
+  division: academic_social
+  campus: both
+  tags:
+  - research
+  - career
+  start_offset: null
+  end_offset: null
+  trend: 0.8
+  description: '[FAKE] 모의 UN 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 126
+  name: 독서 동아리
+  category: club
+  division: academic_social
+  campus: humanities
+  tags:
+  - research
+  - career
+  start_offset: -5
+  end_offset: 4
+  trend: 0.3
+  description: '[FAKE] 독서 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 127
+  name: 교육 봉사 동아리
+  category: club
+  division: volunteer
+  campus: natural
+  tags:
+  - volunteer
+  start_offset: -5
+  end_offset: 13
+  trend: 0.1
+  description: '[FAKE] 교육 봉사 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 128
+  name: 환경 보호 동아리
+  category: club
+  division: volunteer
+  campus: both
+  tags:
+  - volunteer
+  start_offset: null
+  end_offset: null
+  trend: 0.6
+  description: '[FAKE] 환경 보호 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 129
+  name: 유기동물 봉사 동아리
+  category: club
+  division: volunteer
+  campus: humanities
+  tags:
+  - volunteer
+  start_offset: -5
+  end_offset: 27
+  trend: 0.1
+  description: '[FAKE] 유기동물 봉사 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 130
+  name: AI 연구 동아리
+  category: club
+  division: science_tech
+  campus: both
+  tags:
+  - ai_data
+  - software
+  start_offset: null
+  end_offset: null
+  trend: 0.4
+  description: '[FAKE] AI 연구 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 131
+  name: 로봇 제작 동아리
+  category: club
+  division: science_tech
+  campus: humanities
+  tags:
+  - ai_data
+  - software
+  start_offset: -5
+  end_offset: 25
+  trend: 0.9
+  description: '[FAKE] 로봇 제작 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 132
+  name: 알고리즘 스터디 동아리
+  category: club
+  division: science_tech
+  campus: natural
+  tags:
+  - ai_data
+  - software
+  start_offset: -5
+  end_offset: 7
+  trend: 0.4
+  description: '[FAKE] 알고리즘 스터디 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 133
+  name: 웹 개발 동아리
+  category: club
+  division: science_tech
+  campus: both
+  tags:
+  - ai_data
+  - software
+  start_offset: -5
+  end_offset: 14
+  trend: 0.9
+  description: '[FAKE] 웹 개발 동아리입니다. 데모용 가상 데이터예요.'
+  meeting: 학생회관 301호, 목요일 18시
+  apply_url: https://example.com/fake-club
+  needs_check: false
+- id: 134
+  name: 글로벌 버디
+  category: extracurricular
+  division: null
+  campus: both
+  tags:
+  - exchange
+  start_offset: -3
+  end_offset: 17
+  trend: 0.5
+  description: '[FAKE] 글로벌 버디. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 135
+  name: 멘토링 프로그램
+  category: extracurricular
+  division: null
+  campus: natural
+  tags:
+  - career
+  start_offset: -3
+  end_offset: 23
+  trend: 0.2
+  description: '[FAKE] 멘토링 프로그램. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 136
+  name: 영어 회화 스터디
+  category: extracurricular
+  division: null
+  campus: humanities
+  tags:
+  - exchange
+  start_offset: -3
+  end_offset: 29
+  trend: 0.9
+  description: '[FAKE] 영어 회화 스터디. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 137
+  name: 진로 탐색 워크숍
+  category: extracurricular
+  division: null
+  campus: both
+  tags:
+  - career
+  start_offset: -3
+  end_offset: 7
+  trend: 0.6
+  description: '[FAKE] 진로 탐색 워크숍. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 138
+  name: 창업 아이디어 캠프
+  category: extracurricular
+  division: null
+  campus: natural
+  tags:
+  - startup
+  start_offset: null
+  end_offset: null
+  trend: 0.3
+  description: '[FAKE] 창업 아이디어 캠프. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 139
+  name: 교환학생 설명회
+  category: extracurricular
+  division: null
+  campus: humanities
+  tags:
+  - exchange
+  start_offset: -3
+  end_offset: 19
+  trend: 0.0
+  description: '[FAKE] 교환학생 설명회. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 140
+  name: 캠퍼스 투어 가이드
+  category: extracurricular
+  division: null
+  campus: both
+  tags:
+  - career
+  start_offset: -3
+  end_offset: 25
+  trend: 0.7
+  description: '[FAKE] 캠퍼스 투어 가이드. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 141
+  name: 독서 마라톤
+  category: extracurricular
+  division: null
+  campus: natural
+  tags:
+  - reading
+  start_offset: -3
+  end_offset: 3
+  trend: 0.4
+  description: '[FAKE] 독서 마라톤. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 142
+  name: 신입생 환영 행사 스태프
+  category: student_council
+  division: null
+  campus: both
+  tags:
+  - friends
+  start_offset: -3
+  end_offset: 17
+  trend: 0.5
+  description: '[FAKE] 신입생 환영 행사 스태프. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 143
+  name: 학생회 서포터즈
+  category: student_council
+  division: null
+  campus: natural
+  tags:
+  - friends
+  start_offset: -3
+  end_offset: 23
+  trend: 0.2
+  description: '[FAKE] 학생회 서포터즈. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 144
+  name: 축제 기획단
+  category: student_council
+  division: null
+  campus: humanities
+  tags:
+  - friends
+  start_offset: -3
+  end_offset: 29
+  trend: 0.9
+  description: '[FAKE] 축제 기획단. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 145
+  name: 학과 홍보 대사
+  category: student_council
+  division: null
+  campus: both
+  tags:
+  - friends
+  start_offset: -3
+  end_offset: 7
+  trend: 0.6
+  description: '[FAKE] 학과 홍보 대사. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 146
+  name: 동아리 박람회 운영진
+  category: student_council
+  division: null
+  campus: natural
+  tags:
+  - friends
+  start_offset: null
+  end_offset: null
+  trend: 0.3
+  description: '[FAKE] 동아리 박람회 운영진. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 147
+  name: 복지 아이디어 공모
+  category: student_council
+  division: null
+  campus: humanities
+  tags:
+  - friends
+  start_offset: -3
+  end_offset: 19
+  trend: 0.0
+  description: '[FAKE] 복지 아이디어 공모. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 148
+  name: 캠퍼스 해커톤
+  category: external
+  division: null
+  campus: both
+  tags:
+  - software
+  - contest
+  start_offset: -3
+  end_offset: 10
+  trend: 0.8
+  description: '[FAKE] 캠퍼스 해커톤. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 149
+  name: 공모전 팀 매칭
+  category: external
+  division: null
+  campus: natural
+  tags:
+  - contest
+  - career
+  start_offset: -3
+  end_offset: 16
+  trend: 0.5
+  description: '[FAKE] 공모전 팀 매칭. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 150
+  name: 대외 봉사단
+  category: external
+  division: null
+  campus: humanities
+  tags:
+  - volunteer
+  start_offset: -3
+  end_offset: 22
+  trend: 0.2
+  description: '[FAKE] 대외 봉사단. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 151
+  name: 기업 연계 인턴십 설명회
+  category: external
+  division: null
+  campus: both
+  tags:
+  - career
+  start_offset: -3
+  end_offset: 28
+  trend: 0.9
+  description: '[FAKE] 기업 연계 인턴십 설명회. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 152
+  name: 데이터 분석 경진대회
+  category: external
+  division: null
+  campus: natural
+  tags:
+  - ai_data
+  - contest
+  start_offset: null
+  end_offset: null
+  trend: 0.6
+  description: '[FAKE] 데이터 분석 경진대회. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: true
+- id: 153
+  name: 환경 캠페인 공모전
+  category: external
+  division: null
+  campus: humanities
+  tags:
+  - contest
+  - career
+  - volunteer
+  start_offset: -3
+  end_offset: 12
+  trend: 0.3
+  description: '[FAKE] 환경 캠페인 공모전. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 154
+  name: 스타트업 서포터즈
+  category: external
+  division: null
+  campus: both
+  tags:
+  - startup
+  start_offset: -3
+  end_offset: 18
+  trend: 0.0
+  description: '[FAKE] 스타트업 서포터즈. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false
+- id: 155
+  name: 국제 학생 컨퍼런스
+  category: external
+  division: null
+  campus: natural
+  tags:
+  - exchange
+  - research
+  start_offset: -3
+  end_offset: 24
+  trend: 0.7
+  description: '[FAKE] 국제 학생 컨퍼런스. 데모용 가상 데이터예요.'
+  meeting: null
+  apply_url: https://example.com/fake-activity
+  needs_check: false

@@ -1,0 +1,15 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/guide/categories",
+    "body": null
+  },
+  "status": 200,
+  "response": {
+    "categories": [
+      "생활",
+      "수강신청",
+      "장학"
+    ]
+  }
+}

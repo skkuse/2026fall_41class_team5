@@ -1,0 +1,9 @@
+event: status
+data: {"stage":"searching","detail":"학교 자료를 찾고 있어요"}
+
+event: delta
+data: {"text":"캠퍼스 생활과 관련된 질문에 답할 수 있어요. 학사·장학·활동·시간표를 물어보세요."}
+
+event: done
+data: {"chatId":4,"status":"out_of_scope","sources":[],"department":null,"deadline":null,"deadlineNoticeId":null}
+

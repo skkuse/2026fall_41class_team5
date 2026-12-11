@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/v1/activities/88/feedback",
+    "body": {
+      "type": "save"
+    }
+  },
+  "status": 201,
+  "response": {
+    "activityId": 88,
+    "type": "save",
+    "preferenceUpdated": true,
+    "alertRegistered": true
+  }
+}

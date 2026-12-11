@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "PUT",
+    "path": "/api/v1/briefings/1/pin",
+    "body": {
+      "pinned": true
+    }
+  },
+  "status": 404,
+  "response": {
+    "error": {
+      "code": "NOT_FOUND",
+      "message": "카드를 찾을 수 없어요."
+    }
+  }
+}

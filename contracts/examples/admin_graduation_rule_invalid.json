@@ -1,0 +1,42 @@
+{
+  "request": {
+    "method": "PUT",
+    "path": "/api/v1/admin/graduation-rules",
+    "body": {
+      "department": "소프트웨어학과",
+      "admissionYear": 2027,
+      "totalCredits": -1,
+      "categoryCredits": {
+        "전공핵심": 30,
+        "전공심화": 42,
+        "교양": 36
+      },
+      "requiredCourses": [
+        "bad code"
+      ],
+      "recommendedCourses": {
+        "1-1": [
+          "GEDT001"
+        ]
+      },
+      "sourceUrl": "https://www.skku.edu/skku/edu/bachelor/graduation.do"
+    }
+  },
+  "status": 422,
+  "response": {
+    "error": {
+      "code": "VALIDATION_ERROR",
+      "message": "입력값을 확인해 주세요.",
+      "fields": [
+        {
+          "field": "totalCredits",
+          "message": "학점은 0 이상의 숫자여야 해요."
+        },
+        {
+          "field": "requiredCourses.0",
+          "message": "과목 코드 형식이 올바르지 않아요."
+        }
+      ]
+    }
+  }
+}

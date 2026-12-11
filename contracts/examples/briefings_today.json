@@ -1,0 +1,94 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/briefings/today",
+    "body": null
+  },
+  "status": 200,
+  "response": {
+    "briefDate": "2026-12-03",
+    "isStale": false,
+    "briefings": [
+      {
+        "briefingId": 5501,
+        "title": "2027학년도 1학기 국가장학금 신청",
+        "summary": "신청 기간과 제출 서류를 미리 확인하세요.",
+        "sourceUrl": "https://demo.skku.edu/notice/5501",
+        "reason": "마감 D-3 · 학부생 대상",
+        "isPinned": false,
+        "guideCardId": 2,
+        "deadline": "2026-12-06",
+        "dday": 3,
+        "deadlineCertain": true,
+        "source": null,
+        "postedAt": null,
+        "collectedAt": null,
+        "updatedAt": null
+      },
+      {
+        "briefingId": 5502,
+        "title": "소프트웨어대학 학부 연구생 모집",
+        "summary": "관심 연구실에서 첫 연구 경험을 시작해 보세요.",
+        "sourceUrl": "https://demo.skku.edu/notice/5502",
+        "reason": "소프트웨어학과 대상",
+        "isPinned": false,
+        "guideCardId": null,
+        "deadline": "2026-12-10",
+        "dday": 7,
+        "deadlineCertain": true,
+        "source": null,
+        "postedAt": null,
+        "collectedAt": null,
+        "updatedAt": null
+      },
+      {
+        "briefingId": 5504,
+        "title": "수강신청 안내 및 일정",
+        "summary": "학년별 수강신청 일정과 책가방 사용법을 안내해요.",
+        "sourceUrl": "https://demo.skku.edu/notice/5504",
+        "reason": "같은 학과 신입생이 많이 확인함",
+        "isPinned": false,
+        "guideCardId": 1,
+        "deadline": "2026-12-23",
+        "dday": 20,
+        "deadlineCertain": true,
+        "source": null,
+        "postedAt": null,
+        "collectedAt": null,
+        "updatedAt": null
+      },
+      {
+        "briefingId": 5503,
+        "title": "겨울방학 글로벌 버디 프로그램",
+        "summary": "교환학생과 언어·문화를 나누는 프로그램이에요.",
+        "sourceUrl": "https://demo.skku.edu/notice/5503",
+        "reason": "관심 주제: 국제교류",
+        "isPinned": false,
+        "guideCardId": null,
+        "deadline": "2026-12-15",
+        "dday": null,
+        "deadlineCertain": false,
+        "source": null,
+        "postedAt": null,
+        "collectedAt": null,
+        "updatedAt": null
+      },
+      {
+        "briefingId": 5505,
+        "title": "교내 메이커스페이스 이용 안내",
+        "summary": "장비 예약과 안전 교육 방법을 소개해요.",
+        "sourceUrl": "https://demo.skku.edu/notice/5505",
+        "reason": "학교생활 가이드",
+        "isPinned": false,
+        "guideCardId": 3,
+        "deadline": null,
+        "dday": null,
+        "deadlineCertain": false,
+        "source": null,
+        "postedAt": null,
+        "collectedAt": null,
+        "updatedAt": null
+      }
+    ]
+  }
+}

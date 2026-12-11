@@ -1,0 +1,14 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/admin/crawl-targets",
+    "body": null
+  },
+  "status": 403,
+  "response": {
+    "error": {
+      "code": "FORBIDDEN",
+      "message": "관리자만 사용할 수 있어요."
+    }
+  }
+}

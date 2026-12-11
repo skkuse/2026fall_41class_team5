@@ -1,0 +1,30 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/v1/onboarding/complete",
+    "body": {
+      "department": "소프트웨어학과",
+      "admissionYear": 2026,
+      "residence": "commute",
+      "commuteMinutes": 40,
+      "hobbies": [
+        "reading"
+      ],
+      "interests": [
+        "ai_data"
+      ],
+      "goals": [
+        "club"
+      ],
+      "goalText": "학회 활동"
+    }
+  },
+  "status": 200,
+  "response": {
+    "onboardingDone": true,
+    "admissionYear": 2026,
+    "studentType": "freshman",
+    "hasCompletedCourses": false,
+    "firstPickStatus": "ready"
+  }
+}

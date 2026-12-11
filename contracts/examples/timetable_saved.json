@@ -1,0 +1,24 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/timetables/saved",
+    "body": null
+  },
+  "status": 200,
+  "response": {
+    "timetables": [
+      {
+        "timetableId": 7001,
+        "semester": "2027-1",
+        "totalCredits": 12.0,
+        "courseCodes": [
+          "SWE3011-41",
+          "SWE3002-41",
+          "SWE2015-41",
+          "GEC1002-41"
+        ],
+        "createdAt": "2026-12-03T00:01:12+09:00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "PUT",
+    "path": "/api/v1/onboarding/draft",
+    "body": {
+      "step": 2,
+      "answers": {
+        "department": "소프트웨어학과",
+        "admissionYear": 2026,
+        "residence": "dorm"
+      }
+    }
+  },
+  "status": 200,
+  "response": {
+    "savedStep": 2
+  }
+}

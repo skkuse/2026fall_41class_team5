@@ -1,0 +1,27 @@
+# MOCK seed (DG-2): failed-answer review queue (FR-ADM-04). Fabricated demo questions only.
+- caseId: 41
+  chatId: 1042
+  reason: down_rating
+  question: 장학금 신청은 어떻게 해?
+  answer: "국가장학금은 한국장학재단에서 신청 기간 안에 신청해야 해요 [1]."
+  sources:
+    - {title: "[MOCK] 국가장학금 신청 안내", url: "https://demo.skku.edu/notice/5501", postedAt: "2026-11-20"}
+  verifyResult: 통과
+  createdAt: "2026-12-01T11:00:00+09:00"
+- caseId: 42
+  chatId: 1051
+  reason: held
+  question: 계절학기 학점 인정 범위가 어떻게 돼?
+  answer: "근거를 찾지 못해 답변을 보류했어요."
+  sources: []
+  verifyResult: 근거 부족
+  createdAt: "2026-12-01T15:30:00+09:00"
+- caseId: 43
+  chatId: 1063
+  reason: down_rating
+  question: 기숙사 퇴사 신청 기한은?
+  answer: "퇴사 신청은 학기 종료 2주 전까지예요 [1]."
+  sources:
+    - {title: "[MOCK] 생활관 안내", url: "https://demo.skku.edu/notice/5505", postedAt: "2026-10-02"}
+  verifyResult: 통과
+  createdAt: "2026-12-02T09:10:00+09:00"

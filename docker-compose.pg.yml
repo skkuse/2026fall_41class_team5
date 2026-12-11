@@ -1,0 +1,28 @@
+# THROWAWAY PostgreSQL 16 + pgvector for migration verification only. Not the demo DB (demo stays SQLite, DG-3).
+#   docker compose -f docker-compose.pg.yml up -d
+#   export CP_PG_DSN=postgresql://cp_test:cp_test_throwaway@127.0.0.1:55432/cp_migration_test
+#   python -m app.db.migrate --apply        (from backend/)     # then scripts/pg/load_from_sqlite.py --apply
+#   docker compose -f docker-compose.pg.yml down -v              # destroys only this project/container/volume
+# Loopback only, non-default port 55432, data on a Docker-managed test-only volume (kept by `down`, removed by
+# `down -v`), own project/network/container name.
+name: campus-pilot-pg-test
+services:
+  pg:
+    image: pgvector/pgvector:pg16
+    container_name: cp-pg-migration-test
+    environment:
+      POSTGRES_USER: cp_test
+      POSTGRES_PASSWORD: cp_test_throwaway
+      POSTGRES_DB: cp_migration_test
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - cp-pg-migration-test-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cp_test -d cp_migration_test"]
+      interval: 3s
+      retries: 20
+
+volumes:
+  cp-pg-migration-test-data:
+    name: cp-pg-migration-test-data

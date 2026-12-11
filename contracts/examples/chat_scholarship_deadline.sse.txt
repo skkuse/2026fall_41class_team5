@@ -1,0 +1,15 @@
+event: status
+data: {"stage":"searching","detail":"학교 자료를 찾고 있어요"}
+
+event: status
+data: {"stage":"verifying","detail":"공식 출처를 확인하고 있어요"}
+
+event: delta
+data: {"text":"1차 신청은 12월 말까지예요 [1]."}
+
+event: delta
+data: {"text":" 한국장학재단 홈페이지에서 신청하고 서류를 제출하세요 [2]."}
+
+event: done
+data: {"chatId":2,"status":"answered","sources":[{"title":"국가장학금 신청 안내","url":"https://demo.skku.edu/notice/5501","postedAt":"2026-11-20"},{"title":"한국장학재단 안내","url":"https://www.kosaf.go.kr/guide","postedAt":null}],"department":null,"deadline":"2026-12-17","deadlineNoticeId":5501}
+
